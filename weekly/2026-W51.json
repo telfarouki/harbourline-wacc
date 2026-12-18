@@ -1,0 +1,2597 @@
+{
+ "week": "2026-W51",
+ "as_of": "2026-12-19",
+ "global": {
+  "us10y_pct": 4.9,
+  "us10y_date": "2026-12-16",
+  "us10y_source_url": "https://fred.stlouisfed.org/series/DGS10",
+  "damodaran_update": "January 5, 2026",
+  "mature_erp_pct": 4.23,
+  "damodaran_source_url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/ctryprem.html",
+  "note": "Refreshed 2026-12-19: FRED DGS10 latest observation 4.90 on 2026-12-16 (4.84 on 12-15, 4.86 on 12-14, 4.88 on 12-11, 4.93 on 12-10); page copy retrieved 2026-12-18. Damodaran page reads 'Last updated: January 5, 2026'; mature_erp_pct = ERP shown for zero-spread Aaa countries (US 4.46 less 0.23 default spread)."
+ },
+ "countries": {
+  "AFG": {
+   "ratings": {
+    "moodys": null,
+    "sp": null,
+    "fitch": null
+   },
+   "corporate_tax_pct": 10,
+   "tax_source_url": "https://orbitax.com/news/country/article/Afghanistan-Tax-Reform-Include-62778",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-05",
+   "note": "unrated by all three agencies (not in any agency table on Wikipedia's list of countries by credit rating, listed there among unrated UN members; not confirmed on an agency page); sanctions/unrecognised government; CIT cut from 20% to 10% per Revenue Department guidelines published 2026-07-14 (20% still for mining), effective date not stated; no USD sovereign bond; no documented project-loan margin found | Re-verified 2026-12-05: Orbitax tax article and unrated status re-read, nothing changed"
+  },
+  "AGO": {
+   "ratings": {
+    "moodys": {
+     "rating": "B3",
+     "outlook": "positive",
+     "as_of": "2026-09-25",
+     "source_url": "https://furtherafrica.com/2026/10/01/angola-moodys-outlook-turns-positive-on-macro-gains/"
+    },
+    "sp": {
+     "rating": "B-",
+     "outlook": "stable",
+     "as_of": "2026-08-14",
+     "source_url": "https://www.verangola.net/va/en/082026/Economy/49861/SP-maintains-Angola's-rating-at-B--with-a-stable-outlook.htm"
+    },
+    "fitch": {
+     "rating": "B-",
+     "outlook": "stable",
+     "as_of": "2026-11-06",
+     "source_url": "https://mercado.co.ao/fitch-mantem-angola-em-b-e-alerta-para-riscos-da-divida-externa/"
+    }
+   },
+   "corporate_tax_pct": 25,
+   "tax_source_url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+   "eurobond": {
+    "yield_pct": 11.133,
+    "instrument": "Angola 9.875% USD due 31 Mar 2037 (XS3328007870)",
+    "as_of": "2026-12-18",
+    "source_url": "https://www.africaneurobonds.com/learn/angola/9-875-percent-2037/"
+   },
+   "project_spread_pct": 3.6,
+   "project_spread_basis": "LIBOR + 3.6% on the December 2016 USD 4.1bn syndicated buyer's credit led by ICBC to the Government of Angola for the Caculo Cabaca dam and transmission line (AidData record).",
+   "project_spread_source_url": "https://china.aiddata.org/projects/67110/",
+   "checked": "2026-12-19",
+   "note": "Re-verified 2026-12-19: Moody's B3/positive (outlook stable -> positive 2026-09-25; fxempire, tradingeconomics); S&P B-/stable (tradingeconomics; as_of = Friday before 17 Aug 2026 Ver Angola report, action date not stated); Fitch B-/stable affirmed 2026-11-06 (Mercado 2026-11-10; page could not be re-opened this week, an Africa ratings table dated Oct 2026 agrees on B-/stable); no newer action found; tax 25% (PwC quick chart; PwC significant developments reviewed 2026-06-24 and PwC flash on the 2027 budget proposal of 2026-11-10 mention no change to the 25% Industrial Tax rate); project spread from AidData record 67110 (page could not be re-opened this week, value kept); Eurobond yield = mid of indicative bid/ask yields 11.209/11.056 at 18 Dec 2026 close (africaneurobonds.com, aggregator)."
+  },
+  "ARE": {
+   "ratings": {
+    "moodys": {
+     "rating": "Aa2",
+     "outlook": "stable",
+     "as_of": "2026-06-12",
+     "source_url": "https://www.arabnews.com/node/2647118/business-economy"
+    },
+    "sp": {
+     "rating": "AA",
+     "outlook": "stable",
+     "as_of": "2026-09-06",
+     "source_url": "https://www.arabnews.pk/business/fitch-affirms-qatar-at-aa-sp-maintains-uaes-aa-rating-3000438"
+    },
+    "fitch": {
+     "rating": "AA-",
+     "outlook": "stable",
+     "as_of": "2026-11-13",
+     "source_url": "https://www.arabnews.pk/business/fitch-affirms-uae-at-aa-with-stable-outlook-3007084"
+    }
+   },
+   "corporate_tax_pct": 9,
+   "tax_source_url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+   "eurobond": {
+    "yield_pct": 4.95,
+    "instrument": "Abu Dhabi (Emirate, not UAE federal) generic 10Y sovereign yield (ADCB Asset Management GCC Weekly, Bloomberg data; specific bond not named)",
+    "as_of": "2026-08-26",
+    "source_url": "https://www.adcb.com/en/multimedia/pdfs/2026/september/the-gcc-weekly-market-view-asset-august-27.pdf"
+   },
+   "project_spread_pct": 0.8,
+   "project_spread_basis": "Reported LIBOR + 80 bps on the December 2020 USD 851m four-year mini-perm from seven commercial banks to Dhafra PV2 Energy Co for the 2 GW Al Dhafra solar IPP, Abu Dhabi (AidData record).",
+   "project_spread_source_url": "https://china.aiddata.org/projects/87148",
+   "checked": "2026-12-12",
+   "note": "19 Dec 2026: no rating action in MUFG Middle East Dailies 14-16 Dec or searches; eurobond not refreshed (ADCB lists GCC weeklies dated 11 and 17 Dec 2026 but the PDFs could not be opened (fetch blocked)); checked date kept. | Federal UAE ratings (Abu Dhabi is rated separately). Fully re-verified 12 Dec 2026 (eurobond not refreshed, project spread excepted). Moody's Aa2/stable affirmed (Arab News 14 Jun 2026 and Enterprise 17 Jun 2026, both opened; stored action date 12 Jun kept, action day not stated on these pages). S&P AA/A-1+ stable (Arab News 6 Sep 2026, re-read; as_of = press date). Fitch AA-/stable affirmed (Arab News 15 Nov 2026, opened; as_of 13 Nov = preceding Friday, kept). No UAE sovereign action in the GCMA market archive 20 Nov-8 Dec 2026 or MUFG dailies 30 Nov-9 Dec; Search budget ran out before a dedicated 2-12 Dec 2026 news search; nothing newer found. | Tax: PwC quick chart 9% (reviewed 9 Sep 2026; cached copy). | Eurobond: not refreshed, block unchanged - 4.95% (Abu Dhabi, not UAE federal) re-read in ADCB GCC Weekly 27 Aug 2026 (data to 26 Aug; generic 10Y, bond not named; >3 months old). ADCB lists GCC weeklies to 27 Nov 2026 but the PDFs could not be opened (fetch blocked). FAB MENA Credit Report 9 Nov 2026 lists only ADGB 5.5% 2054 (6.12%), off-tenor. | Project spread: AidData page could not be opened this run (fetch blocked), value left as stored."
+  },
+  "ARM": {
+   "ratings": {
+    "moodys": {
+     "rating": "Ba3",
+     "outlook": "positive",
+     "as_of": "2026-07-28",
+     "source_url": "https://www.fxempire.com/credit-ratings/armenia"
+    },
+    "sp": {
+     "rating": "BB-",
+     "outlook": "positive",
+     "as_of": "2026-02-20",
+     "source_url": "https://www.fxempire.com/credit-ratings/armenia"
+    },
+    "fitch": {
+     "rating": "BB-",
+     "outlook": "positive",
+     "as_of": "2026-12-05",
+     "source_url": "https://armenpress.am/en/article/1267496"
+    }
+   },
+   "corporate_tax_pct": 18,
+   "tax_source_url": "https://taxsummaries.pwc.com/armenia/corporate/taxes-on-corporate-income",
+   "eurobond": {
+    "yield_pct": 6.966,
+    "instrument": "Republic of Armenia 6.75% USD notes due 12 Mar 2035 (XS3020792696)",
+    "as_of": "2026-10-01",
+    "source_url": "https://www.comdirect.de/inf/anleihen/XS3020792696"
+   },
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-12",
+   "note": "Moody's Ba3/positive since 2026-07-28 (outlook stable->positive); S&P BB-/positive 2026-02-20; Fitch affirmed BB-/positive - Armenpress report dated 2026-12-05, Interfax 2026-12-07 (https://interfax.com/newsroom/top-stories/120190/); as_of is the first press-report date, the Fitch release itself was not seen; CIT 18% (PwC, last reviewed 2026-06-30); Eurobond: ~10y 6.75% 2035 benchmark; comdirect quote (Frankfurt, price 99.00) is dated 2026-10-01, no fresher dated yield found since (comdirect page failed and tradingview shows no yield on 2026-12-05, 2026-12-12 and again 2026-12-19); no documented project-loan margin found | Re-verified 2026-12-12 | 2026-12-19: no rating action found for 9-19 Dec 2026 (searches only); nothing else re-checked"
+  },
+  "AUS": {
+   "ratings": {
+    "moodys": {
+     "rating": "Aaa",
+     "outlook": "stable",
+     "as_of": "2026-08-18",
+     "source_url": "https://www.newsquawk.com/headlines/moodys-affirms-australia-at-aaa-maintains-stable-outlook-"
+    },
+    "sp": {
+     "rating": "AAA",
+     "outlook": "stable",
+     "as_of": "2026-08-06",
+     "source_url": "https://www.newsquawk.com/headlines/sp-affirms-australia-aaaa-1-outlook-stable"
+    },
+    "fitch": {
+     "rating": "AAA",
+     "outlook": "stable",
+     "as_of": "2026-10-09",
+     "source_url": "https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/another-ratings-agency-affirms-australias-aaa-credit"
+    }
+   },
+   "corporate_tax_pct": 30,
+   "tax_source_url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-05",
+   "note": "No USD sovereign bond (AUS issues in AUD). Tax from PwC quick chart (25% for small-medium business entities) | no documented project-loan margin found. Re-verified in full 2026-12-05 (Treasurer's media releases of 6 Aug, 18 Aug and 9 Oct 2026; outlooks stable per fxempire). | 2026-12-19: no rating action found in search results for 9-19 Dec; levels Aaa/AAA/AAA still shown on countryeconomy (copy of 2026-12-18)."
+  },
+  "AZE": {
+   "ratings": {
+    "moodys": {
+     "rating": "Baa2",
+     "outlook": "stable",
+     "as_of": "2026-12-10",
+     "source_url": "https://www.trend.az/azerbaijan/4256055.html"
+    },
+    "sp": null,
+    "fitch": {
+     "rating": "BBB-",
+     "outlook": "stable",
+     "as_of": "2026-12-04",
+     "source_url": "https://www.trend.az/azerbaijan/4254209.html"
+    }
+   },
+   "corporate_tax_pct": 20,
+   "tax_source_url": "https://taxsummaries.pwc.com/Azerbaijan/Corporate/Taxes-on-corporate-income",
+   "eurobond": {
+    "yield_pct": 5.4073,
+    "instrument": "Republic of Azerbaijan 5.125% USD notes due 1 Sep 2029 (XS1678623064)",
+    "as_of": "2026-10-09",
+    "source_url": "https://www.finanzen.net/anleihen/a19nxc-aserbaidschan-anleihe"
+   },
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-19",
+   "note": "Moody's upgraded Baa3/positive to Baa2/stable - reported by the Finance Ministry on 2026-12-10 (Trend, Report.az https://report.az/en/finance/ministry-moody-s-upgrades-azerbaijan-s-sovereign-rating-to-baa2-for-first-time and APA, all opened 2026-12-19); as_of is the press-report date, the Moody's release itself was not seen; S&P null: S&P affirmed BB+/positive on 2025-12-05 and then withdrew the rating at the issuer's request (https://report.az/en/amp/finance/s-p-affirms-azerbaijan-s-ratings-withdraws-them); Fitch BBB-/stable affirmed, report published 2026-12-04 (Trend) - as_of is the press-report date; CIT 20% flat (PwC, last reviewed 2026-09-28); Eurobond is the 2029 bond (~3y); the longer 3.5% 2032 sinking bond showed no quote; 2026-12-19: finanzen.net page could not be opened and cbonds shows no price/yield - yield kept from 2026-10-09; no documented project-loan margin found (not re-searched this week)"
+  },
+  "BDI": {
+   "ratings": {
+    "moodys": null,
+    "sp": null,
+    "fitch": null
+   },
+   "corporate_tax_pct": 30,
+   "tax_source_url": "https://www.eac.int/financial/eac-tax-matrices/income-tax-corporates",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-19",
+   "note": "Fully re-verified 2026-12-19. Unrated by Moody's/S&P/Fitch (tradingeconomics rating page shows no agency rows; no rating action found; not confirmed on agency sites); no traded USD sovereign bond. Tax: standard rate 30% per EAC tax matrix (undated; could not be opened this run) and confirmed on taxratesbycountry (https://taxratesbycountry.com/fr/corporate-tax-in-burundi/, June 2026; aggregator). KPMG summary of Finance Law 2026/2027 (promulgated 30 Jun 2026) mentions only new preferential rates for listed companies, no change to the standard rate (https://kpmg.com/us/en/taxnewsflash/news/2026/08/tnf-burundi-tax-measures-in-finance-law-2026-2027.html). | no documented project-loan margin found"
+  },
+  "BEN": {
+   "ratings": {
+    "moodys": {
+     "rating": "Ba3",
+     "outlook": "stable",
+     "as_of": "2026-08-07",
+     "source_url": "https://www.financialafrik.com/en/2026/08/08/breaking-news-moodys-upgrades-benins-sovereign-rating-to-ba3-stable-outlook/"
+    },
+    "sp": {
+     "rating": "BB-",
+     "outlook": "stable",
+     "as_of": "2026-10-16",
+     "source_url": "https://rallies.ai/news/sp-affirms-benins-bb-ratings-outlook-stable-cbd60c97876736b9"
+    },
+    "fitch": {
+     "rating": "BB-",
+     "outlook": "stable",
+     "as_of": "2026-12-11",
+     "source_url": "https://www.financialafrik.com/2026/12/12/benin-fitch-releve-la-note-souveraine-a-bb-avec-perspective-stable/"
+    }
+   },
+   "corporate_tax_pct": 30,
+   "tax_source_url": "https://tradingeconomics.com/benin/corporate-tax-rate",
+   "eurobond": {
+    "yield_pct": 8.208,
+    "instrument": "Benin 8.375% USD due 23 Jan 2041 (XS2976334222)",
+    "as_of": "2026-12-18",
+    "source_url": "https://www.africaneurobonds.com/learn/benin/8-375-percent-2041/"
+   },
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-19",
+   "note": "Fitch upgraded B+ (positive) -> BB- stable on 2026-12-11 (Financial Afrik 2026-12-12; allafrica 2026-12-15 and La Nouvelle Tribune 2026-12-12 agree); S&P affirmed BB- stable, as_of = publication date 2026-10-16 of news item (action day not stated); Moody's Ba3 stable 2026-08-07; tax 30% from aggregator (tradingeconomics, source DGI; no PwC Benin page); Eurobond yield = mid of indicative bid/ask yields (africaneurobonds.com close, aggregator), amortising, 14y final maturity. | no documented project-loan margin found | Other fields re-verified in full 2026-12-12 (no 2027 finance-law CIT rate change found then; not re-searched 2026-12-19). | Eurobond refreshed 2026-12-19: close of 2026-12-18, bid/ask 100.875/101.75, indicative yields 8.262/8.153, mid 8.2075 (africaneurobonds.com bond page)."
+  },
+  "BFA": {
+   "ratings": {
+    "moodys": null,
+    "sp": {
+     "rating": "B-",
+     "outlook": "stable",
+     "as_of": "2026-11-06",
+     "source_url": "https://www.financialafrik.com/en/?p=495044"
+    },
+    "fitch": null
+   },
+   "corporate_tax_pct": 27.5,
+   "tax_source_url": "https://taxatlas.io/country/burkina-faso/corporate-tax",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-05",
+   "note": "rated by S&P only; S&P upgraded CCC+->B- stable (short-term C->B) on 2026-11-06 (Financial Afrik; koaci 2026-11-16 and africtelegraph agree; fxempire/Wikipedia S&P rows stale at CCC+); tax 27.5 from aggregators (taxatlas 2026; Damodaran Jan 2026 table agrees), no PwC page | no USD sovereign bond quote found; no documented project-loan margin found | Re-verified 2026-12-05. | 2026-12-19: no later rating action in search results; 2027 finance-law tax measures still not checked (search budget exhausted)."
+  },
+  "BGD": {
+   "ratings": {
+    "moodys": {
+     "rating": "B2",
+     "outlook": "stable",
+     "as_of": "2026-09-15",
+     "source_url": "https://www.fxempire.com/credit-ratings/bangladesh"
+    },
+    "sp": {
+     "rating": "B+",
+     "outlook": "negative",
+     "as_of": "2026-07-27",
+     "source_url": "https://southasianherald.com/sp-revises-bangladesh-sovereign-credit-outlook-to-negative/"
+    },
+    "fitch": {
+     "rating": "B+",
+     "outlook": "negative",
+     "as_of": "2026-05-13",
+     "source_url": "https://www.fxempire.com/credit-ratings/bangladesh"
+    }
+   },
+   "corporate_tax_pct": 27.5,
+   "tax_source_url": "https://taxsummaries.pwc.com/bangladesh/corporate/taxes-on-corporate-income",
+   "eurobond": null,
+   "project_spread_pct": 2.98,
+   "project_spread_basis": "LIBOR + 2.98% on China Eximbank's May 2018 USD 1.98bn 15-year loan to Bangladesh-China Power Co for phase 1 of the 1320 MW Payra power plant (AidData record).",
+   "project_spread_source_url": "https://china.aiddata.org/projects/52748",
+   "checked": "2026-12-05",
+   "note": "CIT 27.5% is the rate for non-listed ('other') companies (25% if all transactions by bank transfer; listed 22.5%/25%), PwC last reviewed 2026-07-31; no USD sovereign bond quote found | Re-verified 2026-12-05: aggregator re-opened - Moody's B2/stable 2026-09-15, S&P B+/negative 2026-07-27, Fitch B+/negative 2026-05-13, no later action; PwC country page and AidData record (USD 1.984bn, signed 2018-05-12, 15 years, LIBOR + 2.98%) re-read, nothing changed | 2026-12-12: Moody's commentary reported 2026-12-08 (banking environment 'very weak') is explicitly not a rating action - sovereign stays B2/stable (https://newsonair.gov.in/moodys-rates-bangladeshs-banking-environment-very-weak-flags-financial-risks/); nothing else re-checked"
+  },
+  "BHR": {
+   "ratings": {
+    "moodys": {
+     "rating": "B2",
+     "outlook": "negative",
+     "as_of": "2026-04-18",
+     "source_url": "https://thenationalnews.com/business/economy/2026/04/18/moodys-changes-bahrain-and-iraqs-outlook-to-negative-over-war-fallout/"
+    },
+    "sp": {
+     "rating": "B",
+     "outlook": "stable",
+     "as_of": "2026-11-20",
+     "source_url": "https://www.investing.com/news/world-news/sp-affirms-bahrains-bb-rating-as-gulf-backing-offsets-wardriven-slump-5042815"
+    },
+    "fitch": {
+     "rating": "B",
+     "outlook": "stable",
+     "as_of": "2026-02-23",
+     "source_url": "https://www.fxempire.com/credit-ratings/bahrain"
+    }
+   },
+   "corporate_tax_pct": 0,
+   "tax_source_url": "https://taxsummaries.pwc.com/bahrain/corporate/taxes-on-corporate-income",
+   "eurobond": {
+    "yield_pct": 7.53,
+    "instrument": "Bahrain generic 10Y sovereign yield (ADCB Asset Management GCC Weekly, Bloomberg data; specific bond not named)",
+    "as_of": "2026-08-26",
+    "source_url": "https://www.adcb.com/en/multimedia/pdfs/2026/september/the-gcc-weekly-market-view-asset-august-27.pdf"
+   },
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-05",
+   "note": "19 Dec 2026: ratings unchanged - no December action found (searches; tradingeconomics S&P B/stable, Moody's B2/negative). Moody's B2/negative (18 Apr 2026), Fitch B/stable (cut from B+ 23 Feb 2026), S&P B/stable (downgrade 21 Nov 2025; affirmed 20 Nov 2026). | Tax: no general CIT (46% oil/gas; 15% DMTT for large MNE groups; PwC reviewed 26 Jul 2026). TAX WATCH: draft Corporate Income Tax Law (10% on profits above BHD 200,000 / revenue above BHD 1m; proposed effective 1 Jan 2027) - parliament's financial committee advanced the 61-article draft, final vote still pending per Enterprise 11 Dec 2026 (https://enterpriseam.com/menaplus/2026/12/11/bahrain-is-a-vote-away-from-its-first-broad-corporate-income-tax-and-a-step-closer-to-the-gulf-bailout-it-needs/); enactment NOT confirmed - rate left at 0, re-check next week. | Eurobond: generic 10Y yield, bond not named, quote >3 months old (26 Aug 2026); 19 Dec: ADCB lists GCC weeklies dated 11 and 17 Dec 2026 but the PDFs could not be opened (fetch blocked), block unchanged. Undated indication only (not stored): Bahrain 7.125% 10-Jun-2036 USD at 8.82% YTM (divvydiary). | no documented project-loan margin found (not re-searched)"
+  },
+  "BRA": {
+   "ratings": {
+    "moodys": {
+     "rating": "Ba1",
+     "outlook": "stable",
+     "as_of": "2025-05-30",
+     "source_url": "https://www.fxempire.com/credit-ratings/brazil"
+    },
+    "sp": {
+     "rating": "BB",
+     "outlook": "stable",
+     "as_of": "2026-06-25",
+     "source_url": "https://brapi.dev/news/s-p-confirma-nota-bb-do-brasil-e-projeta-divida-de-74-548efe30"
+    },
+    "fitch": {
+     "rating": "BB",
+     "outlook": "stable",
+     "as_of": "2026-06-16",
+     "source_url": "https://forbes.com.br/forbes-money/2026/06/fitch-mantem-nota-bb-para-o-brasil-estavel-porem-longe-do-grau-de-investimento/"
+    }
+   },
+   "corporate_tax_pct": 34,
+   "tax_source_url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+   "eurobond": {
+    "yield_pct": 6.57,
+    "instrument": "Federative Republic of Brazil 7.125% USD global bonds due 20 Jan 2037 (US105756BK57)",
+    "as_of": "2026-12-18",
+    "source_url": "https://www.finanzen.ch/obligationen/7_125-brasilien-foederative-republik-obligation-2037-us105756bk57"
+   },
+   "project_spread_pct": 1.7,
+   "project_spread_basis": "6-month LIBOR + 1.7% on China Eximbank's October 2009 USD 16.7m 10-year buyer's credit to Wilson Sons for the Rio Grande container terminal (Tecon) expansion (AidData record).",
+   "project_spread_source_url": "https://china.aiddata.org/projects/58633",
+   "checked": "2026-11-21",
+   "note": "S&P and Fitch as_of are press-report dates of 2026 affirmations (S&P level/date seen only via a brapi.dev headline). Moody's as_of is last outlook change; on 2026-11-10 a Moody's official confirmed Ba1/stable, next committee 2027 (https://brapi.dev/news/moody-s-ve-risco-de-corte-do-rating-do-brasil-sem-ajuste-2efa7450). Tax from PwC quick chart (IRPJ 25% (15% plus 10% surtax on profit above BRL 20,000/month) plus CSLL 9%). | 2026-12-19: Eurobond refreshed from finanzen.ch (same ISIN): yield 6.57%, quote 2026-12-18 21:11 (bid 103.60; page text computes from 103.983); source switched from Borsa Italiana EuroTLX, whose page is still a copy with reference price 104.17 of 2026-12-11. No rating action found for 9-19 Dec (search-result titles only). countryeconomy lists Fitch BB- for Brazil - treated as stale (it also shows pre-upgrade values for other countries; Forbes 16 Jun 2026 reports Fitch kept BB), not changed. fxempire Brazil and AidData pages not re-opened (fetch blocked); checked date kept."
+  },
+  "BWA": {
+   "ratings": {
+    "moodys": {
+     "rating": "Baa2",
+     "outlook": "stable",
+     "as_of": "2026-09-25",
+     "source_url": "https://www.fxempire.com/credit-ratings/botswana"
+    },
+    "sp": {
+     "rating": "BBB-",
+     "outlook": "negative",
+     "as_of": "2026-09-11",
+     "source_url": "https://furtherafrica.com/2026/09/18/botswana-credit-rating-holds-bbb-minus-amid-diamond-strain/"
+    },
+    "fitch": null
+   },
+   "corporate_tax_pct": 22,
+   "tax_source_url": "https://taxsummaries.pwc.com/botswana/corporate/taxes-on-corporate-income",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-12",
+   "note": "not rated by Fitch (fxempire: NR); re-verified 2026-12-12: S&P BBB-/negative affirmed 2026-09-11 (FurtherAfrica 2026-09-18), downgrade to BBB- was 2026-03-13 (fxempire, tradingeconomics); Moody's Baa1 -> Baa2, outlook negative -> stable, 2026-09-25 (fxempire; tradingeconomics summary agrees); no newer action found; tax 22% (PwC, reviewed 2026-01-09); no USD sovereign eurobond known (absence not re-searched 2026-12-12, search budget exhausted; not confirmed by a primary source); | no documented project-loan margin found"
+  },
+  "CAF": {
+   "ratings": {
+    "moodys": null,
+    "sp": null,
+    "fitch": null
+   },
+   "corporate_tax_pct": 30,
+   "tax_source_url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/countrytaxrates.html",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-11-11",
+   "note": "unrated by Moody's/S&P/Fitch (not confirmed on agency sites); no USD sovereign eurobond known; Tax 30%: Damodaran country tax table (PwC-sourced, Jan 2026 update) and taxatlas.io 2026 table (cites DGID) agree, both last opened 2026-12-12; no PwC summary page | no documented project-loan margin found. 2026-12-19: 2027 finance bill (Sika Finance, 7 Dec 2026) rationalises corporate-tax exemptions and adjusts gold/diamond export duties - no change to the 30% rate reported; rating status and project margin could NOT be re-verified (search budget exhausted, tradingeconomics rating page blocked), so checked date left unchanged."
+  },
+  "CAN": {
+   "ratings": {
+    "moodys": {
+     "rating": "Aaa",
+     "outlook": "stable",
+     "as_of": "2022-11-03",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_countries_by_credit_rating"
+    },
+    "sp": {
+     "rating": "AAA",
+     "outlook": "stable",
+     "as_of": "2026-12-14",
+     "source_url": "https://www.newsquawk.com/headlines/sp-affirms-canada-at-aaaa-1-outlook-stable"
+    },
+    "fitch": {
+     "rating": "AA+",
+     "outlook": "stable",
+     "as_of": "2026-07-14",
+     "source_url": "https://investinglive.com/forex/fitch-affirms-canada-at-aa-with-a-stable-outlook/"
+    }
+   },
+   "corporate_tax_pct": 26.5,
+   "tax_source_url": "https://assets.kpmg.com/content/dam/kpmgsites/ca/pdf/services/tax/corporate-tables/ca-federal-and-provincial-territorial-tax-rates-for-income-earned-by-a-general-corporation-2026-and-2027-en.pdf.coredownload.inline.pdf",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-11-11",
+   "note": "S&P affirmed AAA/A-1+ with stable outlook on Mon 2026-12-14 (newsquawk headline 14 Dec 19:37 UTC; BNN Bloomberg 15 Dec, https://www.bnnbloomberg.ca/business/politics/2026/12/15/sp-global-reaffirms-canadas-aaa-long-term-credit-rating/) - affirmation, no change; S&P has been AAA since 2002-07-29. Moody's date is that of the last rating change per Wikipedia list; recent Moody's affirmation date not found. Tax: Ontario/Quebec combined general rate per KPMG table (as of 31 Mar 2026); no source states one national combined rate: provinces range 23.0% (Alberta) to 30.0% (PEI, NL); PwC: federal 15% plus provincial 8%-15% | no USD sovereign bond quote found; no documented project-loan margin found. | 2026-12-19 partial re-check: Moody's Aaa/stable per tradingeconomics summary (https://tradingeconomics.com/canada/rating, copy of 15 Dec), Fitch AA+ per countryeconomy; PwC quick chart federal 15% plus 8%-15%. NOT opened this run: KPMG table (26.5%), a page dating Moody's 2022-11-03, the Fitch 2026-07-14 article (fetch failed) - not a full re-verification, checked date kept."
+  },
+  "CHL": {
+   "ratings": {
+    "moodys": {
+     "rating": "A2",
+     "outlook": "stable",
+     "as_of": "2026-10-23",
+     "source_url": "https://www.hacienda.cl/noticias-y-eventos/noticias/-moody-s-se-suma-a-s-p-y-fitch-las-tres-principales-clasificadoras-de-riesgo-f4c11e96cbda6"
+    },
+    "sp": {
+     "rating": "A",
+     "outlook": "stable",
+     "as_of": "2026-09-25",
+     "source_url": "https://www.emol.com/noticias/Economia/2026/09/25/1212392/sp-mantiene-nota-soberana.html"
+    },
+    "fitch": {
+     "rating": "A-",
+     "outlook": "stable",
+     "as_of": "2026-09-21",
+     "source_url": "https://www.hacienda.cl/noticias-y-eventos/noticias/fitch-ratifica-clasificacion-de-chile-en-a-y-destaca-consolidacion-fiscal-y"
+    }
+   },
+   "corporate_tax_pct": 27,
+   "tax_source_url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+   "eurobond": {
+    "yield_pct": 5.646,
+    "instrument": "Republic of Chile 3.5% USD notes due 31 Jan 2034 (US168863DV76)",
+    "as_of": "2026-11-11",
+    "source_url": "https://www.finanzen.net/anleihen/a3k1vt-chile-anleihe"
+   },
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-19",
+   "note": "Rating as_of dates are publication dates of the finance-ministry/press reports of the affirmations. Tax from PwC quick chart (chart shows '25 or 27' without saying which regime; higher rate taken). Eurobond quote is the 2034 bond (~7y). | no documented project-loan margin found | Re-verified 2026-12-19: Moody's A2/stable (finance-ministry release; g5noticias copy dated 23 Oct 2026, https://g5noticias.cl/2026/10/23/moodys-se-suma-a-sp-y-fitch-las-tres-principales-clasificadoras-de-riesgo-ratifican-su-confianza-en-la-economia-chilena/), S&P A/stable (hacienda.cl release dated 25 Sep 2026, https://www.hacienda.cl/noticias-y-eventos/noticias/s-p-reafirma-clasificacion-de-chile-en-a-con-perspectiva-estable-y-destaca-el), Fitch A-/stable (hacienda.cl release dated 21 Sep 2026); no later action found in search results. Tax '25 or 27' on PwC quick chart (page copy of 2026-10-27, entry last reviewed 19 Dec 2025). Eurobond NOT refreshed: finanzen.net page re-opened but still the 2026-11-11 copy (5.6462%); Deutsche Boerse shows no quote; onvista price 86.73 has no yield - so the quote is 5+ weeks old. No documented project-loan margin."
+  },
+  "CIV": {
+   "ratings": {
+    "moodys": {
+     "rating": "Ba2",
+     "outlook": "stable",
+     "as_of": "2026-03-13",
+     "source_url": "https://dabafinance.com/en/news/cote-divoire-sovereign-rating-moody-s-ba2-outlook"
+    },
+    "sp": {
+     "rating": "BB",
+     "outlook": "stable",
+     "as_of": "2026-11-13",
+     "source_url": "https://afrimag.net/cote-divoire-rating-bb-b-sp-perspectives-stables/"
+    },
+    "fitch": {
+     "rating": "BB",
+     "outlook": "stable",
+     "as_of": "2026-12-04",
+     "source_url": "https://www.economie-ivoirienne.ci/actualites/cote-divoire-deux-rapports-internationaux-mettent-en-evidence-les-performances"
+    }
+   },
+   "corporate_tax_pct": 25,
+   "tax_source_url": "https://taxsummaries.pwc.com/ivory-coast/corporate/taxes-on-corporate-income",
+   "eurobond": {
+    "yield_pct": 7.756,
+    "instrument": "Cote d'Ivoire 8.25% USD due 30 Jan 2037 (XS2752065479)",
+    "as_of": "2026-12-18",
+    "source_url": "https://www.africaneurobonds.com/learn/cote-divoire/8-25-percent-2037/"
+   },
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-12",
+   "note": "S&P affirmed BB/B stable on 2026-11-13 (afrimag); Moody's Ba2 stable (2026-03-13) on Finance Ministry rating page; Fitch affirmed BB stable (country ceiling BB+), published 2026-12-04 per Finance Ministry news item of 2026-12-09 (affirmation, no change); tax 25% (PwC, reviewed 2026-09-09; 30% telecoms/ICT); 2027 annexe fiscale as reported does not change the 25% rate; Eurobond yield = mid of indicative bid/ask yields (africaneurobonds.com close, aggregator), amortising 2036-37. | no documented project-loan margin found (World Bank case study on the EUR 433m sustainability-linked loan gives no margin) | Re-verified in full 2026-12-12. | Eurobond refreshed 2026-12-19: close of 2026-12-18, bid/ask 102.912/103.662, indicative yields 7.810/7.701, mid 7.7555 (africaneurobonds.com bond page). No rating action found for 9-19 Dec in searches."
+  },
+  "CMR": {
+   "ratings": {
+    "moodys": {
+     "rating": "Caa1",
+     "outlook": "stable",
+     "as_of": "2026-08-21",
+     "source_url": "https://dabafinance.com/en/news/moodys-keeps-cameroon-at-caa1-as-liquidity-risks-persist"
+    },
+    "sp": {
+     "rating": "B-",
+     "outlook": "stable",
+     "as_of": "2026-09-18",
+     "source_url": "https://www.financialafrik.com/en/2026/09/18/cameroon-behind-the-maintenance-of-b-b-sp-places-presidential-succession-under-high-surveillance/"
+    },
+    "fitch": {
+     "rating": "B-",
+     "outlook": "stable",
+     "as_of": "2026-10-16",
+     "source_url": "https://ecomatin.net/fitch-abaisse-la-note-souveraine-du-cameroun-a-b"
+    }
+   },
+   "corporate_tax_pct": 33,
+   "tax_source_url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+   "eurobond": {
+    "yield_pct": 11.93,
+    "instrument": "Cameroon 8.875% USD due 30 Jan 2033 (XS3284960625)",
+    "as_of": "2026-12-18",
+    "source_url": "https://www.africaneurobonds.com/learn/cameroon/8-875-percent-2033/"
+   },
+   "project_spread_pct": 4.0,
+   "project_spread_basis": "6-month LIBOR + 4% on China Eximbank's January 2015 USD 678.3m 15-year buyer's credit to Cameroon (MINEPAT) for the Yaounde water supply project from the Sanaga river (AidData record).",
+   "project_spread_source_url": "https://china.aiddata.org/projects/57333",
+   "checked": "2026-12-12",
+   "note": "re-verified 2026-12-12: Fitch downgraded B to B-, outlook stable, on 2026-10-16 (EcoMatin); S&P affirmed B- stable on 2026-09-18; Moody's Caa1 stable - as_of is a periodic review concluded 21 Aug 2026 (Daba), no rating action; tax 33% = 30% plus 10% council surcharge (PwC, last reviewed 14 Aug 2026); 2027 finance bill adopted by the National Assembly 6-7 Dec 2026 - press reports no change to the standard corporate rate. 2026-12-19: eurobond refreshed - ASK yield 11.93% at the 18 Dec 2026 close (bid yield 12.23%, price 89.625/90.50; africaneurobonds.com bond page, aggregator, indicative), same ask-yield method as before; that site still shows Moody's Caa1 stable, S&P B- stable, Fitch B- stable on 17-18 Dec; no December rating action seen (search budget ran out, limited search). Project spread: AidData record not re-opened, value kept from earlier weeks."
+  },
+  "COD": {
+   "ratings": {
+    "moodys": {
+     "rating": "B3",
+     "outlook": "stable",
+     "as_of": "2026-04-22",
+     "source_url": "https://beninwebtv.bj/rdc-moodys-reexamine-les-risques-souverains-lies-au-boom-du-cuivre-et-aux-tensions-a-lest/"
+    },
+    "sp": {
+     "rating": "B-",
+     "outlook": "positive",
+     "as_of": "2026-01-23",
+     "source_url": "https://www.bloomberg.com/news/articles/2026-01-23/s-p-upgrades-congo-credit-outlook-before-first-eurobond-offering"
+    },
+    "fitch": null
+   },
+   "corporate_tax_pct": 30,
+   "tax_source_url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+   "eurobond": {
+    "yield_pct": 10.46,
+    "instrument": "DR Congo 9.5% USD due 16 Apr 2037 (XS3344646958)",
+    "as_of": "2026-12-17",
+    "source_url": "https://www.africaneurobonds.com/prices/dr-congo/"
+   },
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-19",
+   "note": "re-verified 2026-12-19: Moody's B3 stable - periodic review committee 22 Apr 2026 left the rating unchanged; africaneurobonds.com issuer guide shows B3 stable (last affirmation it lists: 29 Apr 2025); S&P B- outlook stable to positive 2026-01-23 (Bloomberg), reported affirmed 24 Jul 2026 by africaneurobonds.com (citing the S&P release, not opened; as_of left at the outlook change); not rated by Fitch per aggregators; tax 30% on PwC quick chart (last reviewed 21 Apr 2026; cached copy of the chart). Eurobond: ASK yield 10.46% at close 17 Dec 2026 (price 93.50/94.375; africaneurobonds.com, aggregator, indicative; bid yield not shown). Issued Apr 2026, amortising. No December rating action seen (search budget ran out). | no documented project-loan margin found (not re-searched this run: search budget exhausted)"
+  },
+  "COG": {
+   "ratings": {
+    "moodys": {
+     "rating": "Caa2",
+     "outlook": "positive",
+     "as_of": "2026-11-26",
+     "source_url": "https://www.sikafinance.com/marches/congo-moodys-identifie-les-reformes-necessaires-pour-alleger-le-poids-de-la-dette-publique_65997"
+    },
+    "sp": {
+     "rating": "CCC+",
+     "outlook": "stable",
+     "as_of": "2026-07-24",
+     "source_url": "https://www.africaneurobonds.com/learn/congo-brazzaville/"
+    },
+    "fitch": {
+     "rating": "CCC+",
+     "outlook": null,
+     "as_of": "2026-08-14",
+     "source_url": "https://ecomatin.net/congo-fitch-releve-a-ccc-la-note-de-la-dette-en-monnaie-locale-malgre-des-risques-persistants"
+    }
+   },
+   "corporate_tax_pct": 28,
+   "tax_source_url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+   "eurobond": {
+    "yield_pct": 11.53,
+    "instrument": "Republic of Congo 9.5% USD due 26 May 2036 (XS3376882687)",
+    "as_of": "2026-12-17",
+    "source_url": "https://www.africaneurobonds.com/prices/congo-brazzaville/"
+   },
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-19",
+   "note": "re-verified 2026-12-19: Moody's Caa2 positive - outlook moved stable to positive on 27 May 2026 (africaneurobonds.com issuer guide citing Moody's PR; EcoMatin 2026-05-26); as_of 2026-11-26 is a periodic review (no rating action; Sika Finance 27 Nov 2026); S&P CCC+ stable, affirmed 24 Jul 2026 per africaneurobonds.com issuer guide (aggregator citing the S&P release, which was not opened itself; previous stored affirmation 2025-07-25); Fitch 2026-08-14 raised LC rating to CCC+ and affirmed FC at CCC+ (no outlook at this level); tax 28% on PwC quick chart (last reviewed 7 Aug 2026; cached copy of the chart). Eurobond: ASK yield 11.53% at close 17 Dec 2026 (price 89.125/90.125; africaneurobonds.com, aggregator, indicative; bid yield not shown). Amortising 2032-36. No December rating action seen (search budget ran out). | no documented project-loan margin found (not re-searched this run: search budget exhausted)"
+  },
+  "COM": {
+   "ratings": {
+    "moodys": null,
+    "sp": null,
+    "fitch": null
+   },
+   "corporate_tax_pct": 35,
+   "tax_source_url": "https://taxratesbycountry.com/fr/corporate-tax-in-comoros/",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-12",
+   "note": "Fully re-verified 2026-12-12. Unrated: tradingeconomics rating page shows no Moody's/S&P/Fitch rating and no rating action found; not confirmed on agency sites. No traded USD sovereign bond found. Tax: standard rate 35% per taxratesbycountry (note dated June 2026; aggregator, secondary) - previous source (agence-adocc country sheet, 35%, 50% for companies with turnover above KMF 500m) could not be opened this run; no official text found. | no documented project-loan margin found"
+  },
+  "CPV": {
+   "ratings": {
+    "moodys": null,
+    "sp": {
+     "rating": "B+",
+     "outlook": "positive",
+     "as_of": "2026-08-07",
+     "source_url": "https://www.riotimesonline.com/cape-verde-sovereign-rating-electricity-tariff-relief-2026/"
+    },
+    "fitch": {
+     "rating": "B",
+     "outlook": "positive",
+     "as_of": "2026-04-28",
+     "source_url": "https://aman-alliance.org/Home/ContentDetail/102606"
+    }
+   },
+   "corporate_tax_pct": 20.4,
+   "tax_source_url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-19",
+   "note": "not rated by Moody's; tax = 20% plus 2% surcharge (PwC headline 20.40) | no USD sovereign bond quote found; no documented project-loan margin found | S&P upgraded B->B+ positive on 2026-02-06 and affirmed B+/B positive 2026-08-07 (riotimes); Fitch B, outlook to positive 2026-04-28 (Lusa via aman-alliance). | Re-verified in full 2026-12-19: fxempire summary shows S&P B+ positive and Fitch B positive (Apr 28, 2026), Moody's not rated; tradingeconomics shows S&P B+ positive (Feb 06 2026); no later action found in searches (riotimes page for the Aug affirmation not reopened); tax 20.40 on PwC quick chart (reviewed 2026-05-29); PwC flash of 2026-10-19 on the 2027 budget proposal mentions no IRPC rate change and the budget was approved in principle on 2026-11-27 with no IRPC change reported; project-loan margin searched again, none documented."
+  },
+  "DJI": {
+   "ratings": {
+    "moodys": null,
+    "sp": null,
+    "fitch": null
+   },
+   "corporate_tax_pct": 25,
+   "tax_source_url": "https://export.agence-adocc.com/fr/fiches-pays/djibouti/investir-3",
+   "eurobond": null,
+   "project_spread_pct": 1.8,
+   "project_spread_basis": "LIBOR + 1.8% assumed for ICBC's 2016 USD 50m loan for the Doraleh Multipurpose Port (Port of Djibouti S.A., state-guaranteed), per AidData staff comments citing a 2020 statement by the DPFZA chairman; not confirmed by a loan document.",
+   "project_spread_source_url": "https://china.aiddata.org/projects/91872",
+   "checked": "2026-12-19",
+   "note": "Fully re-verified 2026-12-19. Unrated by Moody's/S&P/Fitch (tradingeconomics rating page shows no agency rows; no rating action found; not confirmed on agency sites); no traded USD sovereign bond. Tax 25%: agence-adocc country sheet (stored source) could not be opened this run; 25% confirmed on two secondary sources opened this run (https://taxratesbycountry.com/fr/corporate-tax-in-djibouti/, June 2026; https://www.aaptaxlaw.com/World-Taxes/djibouti-tax-rates-its-corporate-tax-vat-withholding-tax.html); no official text found, no 2027 finance-law change found. Project spread: AidData record 91872 re-opened - staff comments cite a 2020 statement by the DPFZA chairman of LIBOR + 1.8% and AidData assumes it applies to the ICBC loan (record's loan box shows a 2.646% variable initial rate); not confirmed by a loan document."
+  },
+  "DOM": {
+   "ratings": {
+    "moodys": {
+     "rating": "Ba2",
+     "outlook": "stable",
+     "as_of": "2025-08-01",
+     "source_url": "https://ensegundos.do/2025/08/01/moodys-mejora-calificacion-crediticia-de-republica-dominicana-a-ba2-con-perspectiva-estable"
+    },
+    "sp": {
+     "rating": "BB",
+     "outlook": "stable",
+     "as_of": "2022-12-19",
+     "source_url": "https://www.fxempire.com/credit-ratings/dominican-republic"
+    },
+    "fitch": {
+     "rating": "BB",
+     "outlook": "stable",
+     "as_of": "2026-11-03",
+     "source_url": "https://ensegundos.do/2026/11/03/fitch-ratings-eleva-la-calificacion-crediticia-de-republica-dominicana-a-bb-con-perspectiva-estable/"
+    }
+   },
+   "corporate_tax_pct": 30,
+   "tax_source_url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+   "eurobond": {
+    "yield_pct": 6.93,
+    "instrument": "Dominican Republic 4.875% USD bonds due 23 Sep 2032 (USP3579ECH82)",
+    "as_of": "2026-12-18",
+    "source_url": "https://www.finanzen.at/anleihen/dominikanische_republikdl-bonds_202020-32_regs-anleihe-2032-usp3579ech82"
+   },
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-19",
+   "note": "Fitch upgrade BB- to BB: as_of is the date of the first press/government reports (2026-11-03); Fitch's own release not seen. Moody's upgrade Ba3 to Ba2 announced 2025-08-01. S&P date is last rating change (S&P reaffirmed BB during 2026 per elDinero, exact day not found). Tax from PwC quick chart. Eurobond quote is the 2032 bond (~6y). | no documented project-loan margin found | Re-verified 2026-12-19: Fitch BB/stable upgrade from BB- (revistamercado.do 6 Nov 2026, https://revistamercado.do/market-brief/finanzas/por-que-fitch-subio-la-nota-de-rd-a-bb-lo-que-significa-para-la-deuda-del-pais-y-los-prestamos/; newsinamerica 9 Nov 2026); Moody's Ba2/stable (Aug 2025 upgrade) and S&P BB per elDinero 29 Oct 2026 (https://eldinero.com.do/386565/economia-dominicana-con-nota-a-en-las-evaluaciones-internacionales/) and countryeconomy; S&P outlook 'stable' rests on the fxempire row of 2022-12-19 (page copy of 27 Oct 2026) - elDinero gives no outlook. Tax 30% on PwC quick chart (page copy of 2026-10-27). Eurobond refreshed from finanzen.at (same ISIN, Stuttgart): yield 6.93% at 90.51, quote 2026-12-18 21:01 (was 6.9023% on 2026-11-20 from finanzen.net). No rating action found for 9-19 Dec."
+  },
+  "DZA": {
+   "ratings": {
+    "moodys": null,
+    "sp": null,
+    "fitch": null
+   },
+   "corporate_tax_pct": 26,
+   "tax_source_url": "https://tradingeconomics.com/country-list/corporate-tax-rate?continent=africa",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-11-28",
+   "note": "unrated by Moody's/S&P/Fitch; tax 26 from aggregator (tradingeconomics Africa list; Damodaran Jan 2026 table agreed; PwC quick chart does not list Algeria) | no USD sovereign bond quote found; no documented project-loan margin found | Re-verified 2026-11-28; 2027 finance bill adopted by APN 2026-11-16, reported with no general rate increase (observalgerie 2026-11-17). | 2026-12-19 partial check only (checked date not advanced): tradingeconomics rating page still shows no agency rows, Moody's issuer page shows no rating, PLF 2027 summaries show no IBS rate change; the tax figure's source pages could not be reopened this run."
+  },
+  "ECU": {
+   "ratings": {
+    "moodys": {
+     "rating": "Caa1",
+     "outlook": "stable",
+     "as_of": "2026-01-26",
+     "source_url": "https://www.fxempire.com/credit-ratings/ecuador"
+    },
+    "sp": {
+     "rating": "B",
+     "outlook": "stable",
+     "as_of": "2026-08-13",
+     "source_url": "https://ire.finanzas.gob.ec/content/2026/08/2026.08.13_101.pdf"
+    },
+    "fitch": {
+     "rating": "B-",
+     "outlook": "stable",
+     "as_of": "2026-02-25",
+     "source_url": "https://www.fxempire.com/credit-ratings/ecuador"
+    }
+   },
+   "corporate_tax_pct": 25,
+   "tax_source_url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+   "eurobond": {
+    "yield_pct": 9.19,
+    "instrument": "Republic of Ecuador 5.5% step-up USD bonds due 31 Jul 2040 (144A tranche, XS2214239258)",
+    "as_of": "2026-12-18",
+    "source_url": "https://www.finanzen.at/anleihen/dl-notes_202036-40_144a-anleihe-2040-xs2214239258/fse"
+   },
+   "project_spread_pct": 4.2,
+   "project_spread_basis": "6-month LIBOR + 4.2% on China Eximbank's October 2014 USD 484.6m 15-year buyer's credit to the Government of Ecuador for the 500kV/230kV transmission lines and substations project (AidData record).",
+   "project_spread_source_url": "https://china.aiddata.org/projects/58432/",
+   "checked": "2026-12-05",
+   "note": "Tax from PwC quick chart (22%, 25% or 28% depending on shareholder structure and disclosure compliance; middle rate taken). Eurobond: ~14y tenor, 144A tranche of the 2040 step-up bond. Re-verified in full 2026-12-05: S&P B/stable (upgrade from B- on 2026-08-13) per finance ministry bulletin 101 (fxempire and countryeconomy still show S&P B- - stale); Moody's Caa1/stable (2026-01-26) and Fitch B-/stable (2026-02-25) per fxempire. | 2026-12-19: Eurobond refreshed from finanzen.at (same ISIN, Frankfurt): yield 9.19% at 73.01, quote 2026-12-18 09:26 (was 9.113% on 2026-12-04 from finanzen.net Quotrix); quotes for this bond are thin and volatile. No rating action found for 9-19 Dec (search-result titles only; fxempire page is a copy of 27 Oct)."
+  },
+  "EGY": {
+   "ratings": {
+    "moodys": {
+     "rating": "B3",
+     "outlook": "positive",
+     "as_of": "2026-10-16",
+     "source_url": "https://www.thenationalnews.com/business/economy/2026/10/17/egypt-boosted-by-moodys-upgrade-as-inflation-eases-and-investor-confidence-grows/"
+    },
+    "sp": {
+     "rating": "B",
+     "outlook": "stable",
+     "as_of": "2026-10-09",
+     "source_url": "https://arabfinance.com/en/news/newdetails/s-p-keeps-egypt-ratings-with-stable-outlook"
+    },
+    "fitch": {
+     "rating": "B",
+     "outlook": "stable",
+     "as_of": "2026-10-08",
+     "source_url": "https://www.bankygate.com/en/77936"
+    }
+   },
+   "corporate_tax_pct": 22.5,
+   "tax_source_url": "https://taxsummaries.pwc.com/egypt/corporate/taxes-on-corporate-income",
+   "eurobond": {
+    "yield_pct": 8.995,
+    "instrument": "Egypt 7.625% USD due 20 May 2034 (XS3305218136)",
+    "as_of": "2026-12-11",
+    "source_url": "https://www.africaneurobonds.com/learn/egypt/7-625-percent-2034/"
+   },
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-12",
+   "note": "Moody's upgraded Caa1->B3 positive on 2026-10-16; Fitch affirmed B stable 2026-10-08; S&P affirmed B/B stable, date 2026-10-09 inferred (a day after Fitch), exact day not stated; tax 22.5% (PwC, reviewed 2026-08-17); Eurobond yield = mid of indicative bid/ask yields (africaneurobonds.com close, aggregator), next USD line is 2040. | no documented project-loan margin found | Re-verified in full 2026-12-12: Eurobond close of 2026-12-11, bid/ask 92.375/93.00, indicative yields 9.06/8.93, mid 8.995. | 2026-12-19: Eurobond yield NOT refreshed: bond page available only as an 11 Dec copy; the site's Egypt price page shows a 17 Dec close of 92.267/93.017 but no yield, so the 11 Dec yield is kept. No rating action or CIT rate change found for 9-19 Dec in searches."
+  },
+  "ERI": {
+   "ratings": {
+    "moodys": null,
+    "sp": null,
+    "fitch": null
+   },
+   "corporate_tax_pct": 30,
+   "tax_source_url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/countrytaxrates.html",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-05",
+   "note": "Fully re-verified 2026-12-05. Unrated by Moody's/S&P/Fitch (tradingeconomics rating page shows no agency rating; not independently confirmed on agency sites); no traded USD sovereign bond found; UN/US sanctions history. Tax 30% per Damodaran table (Jan 2026, not re-opened) and confirmed on taxatlas (https://taxatlas.io/country/eritrea/corporate-tax, updated 28 Jan 2026) - secondary sources only, no official text found. | no documented project-loan margin found"
+  },
+  "ETH": {
+   "ratings": {
+    "moodys": {
+     "rating": "Caa1",
+     "outlook": "positive",
+     "as_of": "2026-12-16",
+     "source_url": "https://allafrica.com/stories/202612180031.html"
+    },
+    "sp": {
+     "rating": "CCC+",
+     "outlook": "stable",
+     "as_of": "2026-12-17",
+     "source_url": "https://allafrica.com/stories/202612180305.html"
+    },
+    "fitch": {
+     "rating": "RD",
+     "outlook": null,
+     "as_of": "2026-12-09",
+     "source_url": "https://capitalethiopia.com/2026/12/11/ethiopia-awaits-crucial-eurobond-restructuring-vote-as-fitch-affirms-default-rating/"
+    }
+   },
+   "corporate_tax_pct": 30,
+   "tax_source_url": "https://taxsummaries.pwc.com/ethiopia/corporate/taxes-on-corporate-income",
+   "eurobond": null,
+   "project_spread_pct": 3.0,
+   "project_spread_basis": "LIBOR + 3% on China Eximbank's 2013 USD 2.49bn 15-year loan to the Government of Ethiopia for the Addis Ababa-Djibouti railway (AidData record).",
+   "project_spread_source_url": "https://china.aiddata.org/projects/30171",
+   "checked": "2026-12-19",
+   "note": "Ratings re-verified 2026-12-19 (press reports; agency releases not opened). Exiting default: exchange of the defaulted 6.625% 2024 USD1bn note into USD880m 6.15% amortising notes due 15 Jul 2029 won 98.46% bondholder support (Ministry of Finance, 14 Dec 2026; https://allafrica.com/stories/202612160438.html); settlement was expected 18 Dec 2026 (long-stop 31 Dec) - completion NOT confirmed in any source found as of 19 Dec. Moody's upgraded the LT foreign-currency issuer rating to Caa1 from Caa3 (local currency to Caa1 from Caa2), outlook positive, on 16 Dec 2026 (allAfrica/Addis Standard, Garowe Online, Ecofin). S&P raised the LT foreign-currency rating to CCC+ from SD, outlook stable, on 17 Dec 2026 (allAfrica/Addis Standard, stockmarket.et, Ecofin https://www.ecofinagency.com/news-finances/1812-61977-moodys-upgrades-ethiopias-credit-rating-in-step-toward-exit-from-default). Fitch still RD: affirmed 9 Dec 2026 with an expected B- on the new notes; Fitch said it would consider an upgrade once the exchange completes - no Fitch upgrade found as of 19 Dec, re-check next week. Eurobond null: no yield quote found for the new 2029 notes (short, about 2.6y amortising; not near 10 years) - re-check once they trade. CIT 30% per PwC (reviewed 15 Jul 2026; not re-opened this run). Project spread per AidData record (LIBOR + 3%, 15 years; restructured 2018; not re-opened this run)."
+  },
+  "GAB": {
+   "ratings": {
+    "moodys": {
+     "rating": "Caa2",
+     "outlook": "negative",
+     "as_of": "2026-06-24",
+     "source_url": "https://www.fxempire.com/credit-ratings/gabon"
+    },
+    "sp": null,
+    "fitch": {
+     "rating": "CCC-",
+     "outlook": null,
+     "as_of": "2026-11-20",
+     "source_url": "https://www.ecofinanceguinee.com/fitch-maintient-la-note-souveraine-du-gabon-a-ccc/"
+    }
+   },
+   "corporate_tax_pct": 30,
+   "tax_source_url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+   "eurobond": {
+    "yield_pct": 12.915,
+    "instrument": "Gabon 9.375% USD due 21 Oct 2034 (XS3517332253)",
+    "as_of": "2026-12-11",
+    "source_url": "https://www.africaneurobonds.com/learn/gabon/9-375-percent-2034/"
+   },
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-11-28",
+   "note": "re-verified 2026-11-28: Fitch affirmed FC CCC- (LC CC) on 2026-11-20 (EcoMatin 23 Nov, re-opened 2026-12-19) - no outlook at this level; CCC- since 2025-12-19; Moody's Caa2 outlook cut stable to negative - fxempire dates it 2026-06-24 (EcoMatin of 25 Jun 2026 says 'Tuesday', i.e. 23 Jun); S&P rating withdrawn 2016; tax 30% standard (35% oil, gas and mining) on PwC quick chart. Eurobond NOT refreshed 2026-12-19: stored 12.915% is the mid of indicative bid/ask yields 13.040/12.790 at the 11 Dec 2026 close (price 83.75/84.75; africaneurobonds.com bond page, aggregator); the 17 Dec 2026 close price of the 2034 is lower (82.763/83.763) with no yield shown, so the current yield is higher than stored (for reference the Gabon 9.375% 2033 showed bid/ask yields 13.545/13.197 at the 18 Dec close); africaneurobonds 17-18 Dec pages still show Fitch CCC- (20 Nov 2026) and Moody's Caa2 negative; no December action seen (search budget ran out). | no documented project-loan margin found (not re-searched this run)"
+  },
+  "GBR": {
+   "ratings": {
+    "moodys": {
+     "rating": "Aa3",
+     "outlook": "stable",
+     "as_of": "2023-10-20",
+     "source_url": "https://www.fxempire.com/credit-ratings/united-kingdom"
+    },
+    "sp": {
+     "rating": "AA",
+     "outlook": "stable",
+     "as_of": "2023-04-21",
+     "source_url": "https://www.fxempire.com/credit-ratings/united-kingdom"
+    },
+    "fitch": {
+     "rating": "AA-",
+     "outlook": "stable",
+     "as_of": "2026-08-14",
+     "source_url": "https://live.euronext.com/en/financial-news/fitch-keeps-uks-credit-rating-aa-stable-outlook"
+    }
+   },
+   "corporate_tax_pct": 25,
+   "tax_source_url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-12",
+   "note": "Moody's (Nov 2025) and S&P (Apr 2026) affirmed since, exact days not found - as_of is last outlook change. Tax from PwC quick chart | no USD sovereign bond quote found; no documented project-loan margin found | Re-verified in full 2026-12-12: Moody's Aa3/stable and S&P AA/stable (fxempire rows 2023-10-20 and 2023-04-21; tradingeconomics summary, https://tradingeconomics.com/united-kingdom/rating); Fitch AA-/stable maintained Fri 2026-08-14 (Euronext/Reuters page); Moody's affirmation before the 26 Nov 2025 budget per AJ Bell (https://www.ajbell.co.uk/news/articles/moodys-affirms-uk-credit-rating-and-outlook-budget). Tax 25% on PwC quick chart. | 2026-12-19: no rating action found in search results for 9-19 Dec; countryeconomy still shows Aa3/AA/AA-."
+  },
+  "GEO": {
+   "ratings": {
+    "moodys": {
+     "rating": "Ba2",
+     "outlook": "stable",
+     "as_of": "2026-06-30",
+     "source_url": "https://www.fxempire.com/credit-ratings/georgia"
+    },
+    "sp": {
+     "rating": "BB",
+     "outlook": "positive",
+     "as_of": "2026-08-07",
+     "source_url": "https://www.fxempire.com/credit-ratings/georgia"
+    },
+    "fitch": {
+     "rating": "BB",
+     "outlook": "positive",
+     "as_of": "2026-10-30",
+     "source_url": "https://sovanews.tv/en/2026/10/31/fitch-revises-georgias-rating-outlook-to-positive-affirms-at-bb/"
+    }
+   },
+   "corporate_tax_pct": 15,
+   "tax_source_url": "https://taxsummaries.pwc.com/georgia/corporate/taxes-on-corporate-income",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-12",
+   "note": "Re-verified 2026-11-21: Moody's outlook negative->stable (NBG release 2026-07-01), S&P outlook stable->positive (NBG release 2026-08-08), Fitch outlook stable->positive on 2026-10-30 (Interfax report dated 2026-11-02); CIT 15% (20% banks and lenders), distributed-profit model, PwC last reviewed 2026-09-02; Eurobond: sovereign USD bond exists - 5.125% due 28 Jan 2031 (XS3262542155, USD 500m, issued early 2026, https://cbonds.ru/bonds/2070409/) - but only an undated price (95.08, wallstreet-online) and no dated yield found, so eurobond left null. | no documented project-loan margin found | 2026-11-28: aggregator shows no action after S&P 2026-08-07 (it does not yet list the Fitch 2026-10-30 outlook change) | Re-verified 2026-12-12: aggregator (fxempire) - Moody's Ba2/stable 2026-06-30, S&P BB/positive 2026-08-07, no later action; Fitch BB/positive 2026-10-30 (sovanews article re-opened, cites Ministry of Finance); CIT 15% unchanged (PwC, last reviewed 2026-09-02); a bill advanced in committee on 2026-12-08 would cut profit tax to 5% for crypto-trading platforms only from 2027-02-01 (https://interfax.com/newsroom/top-stories/120208/) - standard rate not affected; Eurobond: cbonds page for the 5.125% 2031 bond did not open, still no dated yield - left null; project-loan margin could not be re-searched (search budget exhausted), still none documented"
+  },
+  "GHA": {
+   "ratings": {
+    "moodys": {
+     "rating": "B3",
+     "outlook": "stable",
+     "as_of": "2026-10-09",
+     "source_url": "https://dabafinance.com/en/news/moody-s-raises-ghana-s-rating-to-b3-praising-the-country-s-restored-confidence-2026-10-14"
+    },
+    "sp": {
+     "rating": "B-",
+     "outlook": "stable",
+     "as_of": "2026-09-25",
+     "source_url": "https://myjoyonline.com/sp-affirms-ghanas-b-b-credit-ratings-with-stable-outlook"
+    },
+    "fitch": {
+     "rating": "B",
+     "outlook": "positive",
+     "as_of": "2026-05-08",
+     "source_url": "https://allafrica.com/stories/202605110370.html"
+    }
+   },
+   "corporate_tax_pct": 25,
+   "tax_source_url": "https://taxsummaries.pwc.com/ghana/corporate/taxes-on-corporate-income",
+   "eurobond": {
+    "yield_pct": 8.501,
+    "instrument": "Ghana 5% step-up USD due 3 Jul 2035 (restructured DISCO long, XS2893151287)",
+    "as_of": "2026-12-14",
+    "source_url": "https://www.africaneurobonds.com/learn/ghana/5-percent-2035/"
+   },
+   "project_spread_pct": 2.85,
+   "project_spread_basis": "6-month LIBOR + 2.85% on China Development Bank's April 2019 USD 185.6m loan to the Government of Ghana for the Coastal Fishing Landing Sites (fishing ports) project (AidData record).",
+   "project_spread_source_url": "https://china.aiddata.org/projects/30578/",
+   "checked": "2026-12-12",
+   "note": "Moody's upgraded Caa1->B3 on 2026-10-09; Fitch B positive 2026-05-08; S&P affirmed B-/B stable, report of 25 Sept (myjoyonline 2026-09-28, which misprints the year as 2025); tax 25% (PwC, reviewed 2026-03-11); 2027 budget (PwC digest Nov 2026) proposes a new Income Tax Act, no CIT rate change stated; Eurobond yield = mid of indicative bid/ask yields (africaneurobonds.com close, aggregator), restructured amortising bond (instalments from 2030). | Re-verified in full 2026-12-12, incl. project spread on AidData record 30578 (CDB, 2019-04-17, USD 185.57m, 6M LIBOR + 2.85%). | Eurobond refreshed 2026-12-19: bond page (copy of 15 Dec) shows close of 2026-12-14, bid/ask 86.890/87.640, indicative yields 8.591/8.411, mid 8.501 (africaneurobonds.com). No rating action found for 9-19 Dec in searches."
+  },
+  "GIN": {
+   "ratings": {
+    "moodys": null,
+    "sp": {
+     "rating": "B+",
+     "outlook": "positive",
+     "as_of": "2026-03-13",
+     "source_url": "https://www.financialafrik.com/en/2026/03/14/guineas-outlook-raised-by-sp-sovereign-rating-confirmed-at-b/"
+    },
+    "fitch": null
+   },
+   "corporate_tax_pct": 25,
+   "tax_source_url": "https://www.mbudget.gov.gn/wp-content/uploads/Code-General-des-Impots.pdf",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-05",
+   "note": "rated by S&P only (inaugural B+ Sept 2025; outlook to positive 2026-03-13, Financial Afrik); tax: general IS rate 25% per Code General des Impots Art. 229-II on Budget Ministry site (document titled 'projet'; Damodaran Jan 2026 table agrees at 25); 35% telecoms/banks/insurance/petroleum distribution, 30% mining; tradingeconomics showed 30 | no USD sovereign bond quote found; no documented project-loan margin found | Re-verified 2026-12-05 (CGI PDF itself not reopened). | 2026-12-19: no later rating action in search results; 2027 finance-law tax measures still not checked (search budget exhausted)."
+  },
+  "GMB": {
+   "ratings": {
+    "moodys": null,
+    "sp": null,
+    "fitch": null
+   },
+   "corporate_tax_pct": 27,
+   "tax_source_url": "https://tradingeconomics.com/country-list/corporate-tax-rate?continent=africa",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-05",
+   "note": "unrated (Wikipedia rating list: unrated, Fitch rating suspended after its only international bond expired; cnyes shows only 2002-2006 ratings) | no USD sovereign bond quote found (not among africaneurobonds.com issuers); no documented project-loan margin found | Re-verified 2026-12-05: tax 27 confirmed on Damodaran Jan 2026 country tax table (https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/countrytaxrates.html); PwC quick chart does not list Gambia. | 2026-12-19: KPMG TaxNewsFlash of 2026-12-07 on the proposed 2027 budget (presented 2026-10-23) lists no corporate income tax rate change (only rental income tax 15%->13%, proposed); tradingeconomics Gambia page headline still 27 (its descriptive text mentions an older 31% / 1.5% of turnover rule)."
+  },
+  "GNB": {
+   "ratings": {
+    "moodys": null,
+    "sp": null,
+    "fitch": null
+   },
+   "corporate_tax_pct": 25,
+   "tax_source_url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/countrytaxrates.html",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-05",
+   "note": "unrated (Wikipedia rating list: unrated; no agency row on tradingeconomics page) | tax from Damodaran country tax table (PwC-sourced, Jan 2026 update); no PwC summary page | no USD sovereign bond quote found (not among africaneurobonds.com issuers); no documented project-loan margin found | Re-verified 2026-12-05: tax 25 still on Damodaran table. | 2026-12-19: one combined news search for tax changes returned nothing for Guinea-Bissau; search budget then exhausted."
+  },
+  "GNQ": {
+   "ratings": {
+    "moodys": null,
+    "sp": null,
+    "fitch": null
+   },
+   "corporate_tax_pct": 25,
+   "tax_source_url": "https://taxsummaries.pwc.com/equatorial-guinea/corporate/taxes-on-corporate-income",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-12",
+   "note": "re-verified 2026-12-12: unrated by Moody's/S&P/Fitch (tradingeconomics Equatorial Guinea rating page lists no agency rating; not confirmed on agency sites; only a Bloomfield local-currency BBB rating, Apr 2026); tax 25% per PwC Equatorial Guinea summary (last reviewed 21 Nov 2025) - DOUBT: Damodaran's Jan 2026 table still shows 35% (the older rate); no USD sovereign eurobond known; no rating action or tax change found 2-12 Dec (limited search) | no documented project-loan margin found (not re-searched this run: search budget exhausted)"
+  },
+  "IDN": {
+   "ratings": {
+    "moodys": {
+     "rating": "Baa2",
+     "outlook": "negative",
+     "as_of": "2026-02-05",
+     "source_url": "https://www.fxempire.com/credit-ratings/indonesia"
+    },
+    "sp": {
+     "rating": "BBB",
+     "outlook": "stable",
+     "as_of": "2026-07-13",
+     "source_url": "https://www.bi.go.id/en/iru/economic-market-data/Pages/-S&P-Affirmed-Indonesia’s-Sovereign-Credit-Rating-at-BBB-with-Stable-Outlook`.aspx"
+    },
+    "fitch": {
+     "rating": "BBB",
+     "outlook": "negative",
+     "as_of": "2026-03-04",
+     "source_url": "https://www.bi.go.id/en/iru/economic-market-data/Pages/-Fitch-Affirms-the-Republic-of-Indonesia’s-Rating-at-BBB-and-Revises-Outlook-to-Negative.aspx"
+    }
+   },
+   "corporate_tax_pct": 22,
+   "tax_source_url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+   "eurobond": {
+    "yield_pct": 6.212,
+    "instrument": "Republic of Indonesia 6.625% USD notes due 17 Feb 2037 (USY20721AJ83)",
+    "as_of": "2026-11-11",
+    "source_url": "https://www.finanzen.net/anleihen/a0lm2k-indonesien-anleihe"
+   },
+   "project_spread_pct": 2.8,
+   "project_spread_basis": "6-month LIBOR + 2.8% on China Eximbank's May 2009 USD 481m 15-year buyer's credit to PLN for the 3x350 MW Pelabuhan Ratu power station (AidData record).",
+   "project_spread_source_url": "https://china.aiddata.org/projects/38600/",
+   "checked": "2026-11-11",
+   "note": "Moody's Baa2/negative (2026-02-05) and Fitch BBB/negative (2026-03-04) per fxempire and Bank Indonesia; S&P BBB/stable affirmed 2026-07-13 per Bank Indonesia page (fxempire shows S&P negative - stale 2020 entry). | 2026-12-19 partial re-check: fxempire re-opened (https://www.fxempire.com/macro/credit-ratings/indonesia) - Fitch 2026-03-04 and Moody's 2026-02-05 still the latest rows; tax 22% on PwC quick chart (page copy of 2026-10-27). Eurobond NOT refreshed: finanzen.net page re-opened but still the 2026-11-11 copy (6.212%); comdirect page failed; no dated newer quote found - quote is 5+ weeks old. AidData record not re-opened (fetch blocked); checked date kept. No rating action found for 9-19 Dec."
+  },
+  "IND": {
+   "ratings": {
+    "moodys": {
+     "rating": "Baa3",
+     "outlook": "stable",
+     "as_of": "2025-09-29",
+     "source_url": "https://www.outlookbusiness.com/economy-and-policy/moodys-retains-india-rating-at-baa3-maintains-stable-outlook"
+    },
+    "sp": {
+     "rating": "BBB",
+     "outlook": "stable",
+     "as_of": "2026-08-27",
+     "source_url": "https://upstox.com/news/business-news/latest-updates/s-and-p-affirms-india-s-bbb-rating-with-stable-outlook-sees-6-6-growth-this-fiscal/article-199383/"
+    },
+    "fitch": {
+     "rating": "BBB-",
+     "outlook": "stable",
+     "as_of": "2026-08-11",
+     "source_url": "https://businesstoday.in/latest/economy/story/indias-economy-has-been-resilient-fitch-keeps-sovereign-rating-at-bbb-548552-2026-08-11"
+    }
+   },
+   "corporate_tax_pct": 30,
+   "tax_source_url": "https://taxsummaries.pwc.com/india/corporate/taxes-on-corporate-income",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-19",
+   "note": "Re-verified 2026-12-19: Moody's Baa3/stable affirmed 2025-09-29 (article re-opened; a secondary report mentions a periodic review as of 2026-03-31, rating unchanged); S&P BBB/stable affirmed 2026-08-27 (Upstox re-opened); Fitch BBB-/stable affirmed 2026-08-11 (newsonair.gov.in re-opened); no rating action found for 9-19 Dec 2026 (searches only - aggregator page could not be opened); CIT 30% basic rate for larger domestic companies (25% if turnover up to INR 4bn; plus surcharge and cess; optional concessional regimes 22%/15%; foreign companies 35%) - PwC country page, last reviewed 2026-12-14; no USD sovereign bond (India has not issued one); no documented project-loan margin found (searched; reports on Indian renewable project loans seen give no pricing)"
+  },
+  "IRN": {
+   "ratings": {
+    "moodys": null,
+    "sp": null,
+    "fitch": null
+   },
+   "corporate_tax_pct": 25,
+   "tax_source_url": "https://static.heritage.org/index/pdf/2026/2026_indexofeconomicfreedom_iran.pdf",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-05",
+   "note": "19 Dec 2026: not re-searched in depth; values and checked date kept. | Earlier note: Unrated by Moody's/S&P/Fitch; sanctions. Re-verified 5 Dec 2026: Moody's withdrew its Iran rating in June 2002 (MEED); cnyes rating history shows no S&P rating and a last entry of B+/stable dated 24 Apr 2006 (Fitch, per MEED the only other agency then rating Iran); countryeconomy.com/ratings still lists a Fitch 'B+' with Moody's/S&P not rated - treated as a stale legacy entry (that page is also out of date for other countries), but the Fitch withdrawal itself was not confirmed on an opened page, so null is kept from last week's record. | Eurobond: no traded USD sovereign bond found (not confirmed by a primary source). | Tax: Heritage 2026 Index 'top corporate tax rate is 25 percent' (re-read 5 Dec 2026); no change found. | no documented project-loan margin found"
+  },
+  "IRQ": {
+   "ratings": {
+    "moodys": {
+     "rating": "Caa1",
+     "outlook": "negative",
+     "as_of": "2026-04-17",
+     "source_url": "https://thenationalnews.com/business/economy/2026/04/18/moodys-changes-bahrain-and-iraqs-outlook-to-negative-over-war-fallout/"
+    },
+    "sp": {
+     "rating": "B-",
+     "outlook": "negative",
+     "as_of": "2026-06-12",
+     "source_url": "https://www.fxempire.com/macro/credit-ratings/iraq"
+    },
+    "fitch": {
+     "rating": "B-",
+     "outlook": "stable",
+     "as_of": "2026-11-09",
+     "source_url": "https://www.investing.com/news/world-news/fitch-affirms-iraq-at-b-with-stable-outlook-as-reserves-offset-oil-shock-5012831"
+    }
+   },
+   "corporate_tax_pct": 15,
+   "tax_source_url": "https://taxsummaries.pwc.com/iraq/corporate/taxes-on-corporate-income",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-12",
+   "note": "19 Dec 2026: no new action found in searches; PwC quick chart 15% re-read; checked date kept. | Fully re-verified 12 Dec 2026. fxempire history (opened): S&P B-/negative since 12 Jun 2026 (from CreditWatch negative of 17 Mar 2026), Moody's Caa1/negative since 17 Apr 2026, no Fitch row in 2026 (= no change); tradingeconomics agrees for S&P and Moody's; Enterprise 17 Jun 2026 confirms the S&P action. Fitch B-/stable: 9 Nov 2026 affirmation kept from last week (Investing.com page not re-fetchable this run); Fitch B- also on countryeconomy; previous Fitch review announced 15 Dec 2025 (Shafaq, opened). The 'S&P affirmation of 30 Sep 2026' mentioned in earlier notes is not a separate action: the iraqinews page opened this run is dated 14 Jun 2026 and describes the June affirmation. Search budget ran out before a dedicated 2-12 Dec 2026 news search; no newer action found. | Tax: PwC Iraq page (last reviewed 24 Jun 2026; cached copy) 15%, 35% for oil and gas sector contracts. | Eurobond: only USD sovereign bond known is the amortising 5.8% 15-Jan-2028 (~1Y left), no yield quote; null kept (not re-searched). | no documented project-loan margin found (not re-searched)"
+  },
+  "ISR": {
+   "ratings": {
+    "moodys": {
+     "rating": "Baa1",
+     "outlook": "stable",
+     "as_of": "2026-07-14",
+     "source_url": "https://www.ynetnews.com/business/article/rkqzvq4vfe"
+    },
+    "sp": {
+     "rating": "A",
+     "outlook": "stable",
+     "as_of": "2026-05-08",
+     "source_url": "https://www.gov.il/BlobFolder/news/press_140526a/en/RatingsDirect_ResearchUpdate_Israel_3559560_May-8-2026.pdf"
+    },
+    "fitch": {
+     "rating": "A",
+     "outlook": "negative",
+     "as_of": "2026-10-13",
+     "source_url": "https://www.newsru.co.il/finance/2nov2026/moody302.html"
+    }
+   },
+   "corporate_tax_pct": 23,
+   "tax_source_url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-19",
+   "note": "Fully re-verified 19 Dec 2026. Moody's Baa1/stable: periodic review 14 Jul 2026, no action (ynet 15 Jul; outlook moved to stable 30 Jan 2026 per fxempire); S&P A/stable: research update 8 May 2026; semiannual review Fri 6 Nov 2026 closed with no report, rating unchanged (ynet 7 Nov, re-read; it also states Moody's Baa1/stable, Fitch A/negative). Fitch A/negative: affirmed 27 Mar 2026 (Times of Israel); Oct 2026 review without action (stored as_of 13 Oct uncertain by a day); Fitch comment 1 Nov 2026 (Jerusalem Post, re-read) restates A/negative. ynet credit-rating topic page shows nothing after 7 Nov 2026; no December action found. | Tax: PwC quick chart 23% (reviewed 29 Jun 2026); no 2027 rate change found. | Eurobond: USD sovereign bonds exist (e.g. 5.0% 13-Jan-2036) but no USD yield quote found on a reachable page; null kept. | no documented project-loan margin found"
+  },
+  "JOR": {
+   "ratings": {
+    "moodys": {
+     "rating": "Ba3",
+     "outlook": "stable",
+     "as_of": "2026-04-18",
+     "source_url": "https://petra.gov.jo/en/index.php/en/news/moodys-affirms-jordans-credit-rating-at-ba3-with-stable-outlook-despite-regional-instability"
+    },
+    "sp": {
+     "rating": "BB-",
+     "outlook": "stable",
+     "as_of": "2026-08-28",
+     "source_url": "https://www.jordannews.jo/Section-112/Economy/S-P-Affirms-Jordan-s-Credit-Rating-at-BB-Despite-Regional-Pressures-54860"
+    },
+    "fitch": {
+     "rating": "BB-",
+     "outlook": "stable",
+     "as_of": "2026-05-04",
+     "source_url": "https://qna.org.qa/en/News-Area/News/2026-5/4/fitch-ratings-affirms-jordan-at-bb-outlook-stable"
+    }
+   },
+   "corporate_tax_pct": 20,
+   "tax_source_url": "https://taxsummaries.pwc.com/jordan/corporate/taxes-on-corporate-income",
+   "eurobond": null,
+   "project_spread_pct": 3.0,
+   "project_spread_basis": "6-month LIBOR + 3% on the March 2017 USD 1.58bn 15-year syndicated buyer's credit (ICBC, Bank of China, CCB, China Eximbank) to Attarat Power Company for the 554 MW Attarat power plant (AidData record).",
+   "project_spread_source_url": "https://china.aiddata.org/projects/72500",
+   "checked": "2026-12-12",
+   "note": "19 Dec 2026: no new action found in searches; PwC quick chart 20% re-read; checked date kept. | Fully re-verified 12 Dec 2026 (project spread excepted). Moody's affirmed Ba3/stable: Petra report dated 18 Apr 2026 re-read (action day not stated; as_of = press date). S&P BB-/stable and Fitch BB-/stable re-read in Jordan Times articles (pages carry no date; stored as_of 28 Aug / 4 May 2026 and source links kept from earlier runs, not re-fetched); countryeconomy lists Ba3 / BB- / BB-. Search budget ran out before a dedicated 2-12 Dec 2026 news search; no action found. | Tax: PwC Jordan page (last reviewed 5 Jul 2026; cached copy) 20% standard; banks 35%; telecom, insurance, financial intermediation, electricity, mining 24%; national contribution tax on top. | Eurobond: USD Eurobonds exist (2028-2047) but no yield quote on a reachable page; null kept. | Project spread: AidData page could not be opened this run (fetch blocked), value left as stored."
+  },
+  "KAZ": {
+   "ratings": {
+    "moodys": {
+     "rating": "Baa1",
+     "outlook": "stable",
+     "as_of": "2026-09-29",
+     "source_url": "https://astanatimes.com/2026/09/moodys-maintains-kazakhstans-baa1-rating-as-non-oil-sectors-drive-growth/"
+    },
+    "sp": {
+     "rating": "BBB",
+     "outlook": "stable",
+     "as_of": "2026-08-21",
+     "source_url": "https://www.fxempire.com/credit-ratings/kazakhstan"
+    },
+    "fitch": {
+     "rating": "BBB",
+     "outlook": "stable",
+     "as_of": "2026-06-22",
+     "source_url": "https://www.fxempire.com/credit-ratings/kazakhstan"
+    }
+   },
+   "corporate_tax_pct": 20,
+   "tax_source_url": "https://taxsummaries.pwc.com/kazakhstan/corporate/taxes-on-corporate-income",
+   "eurobond": {
+    "yield_pct": 6.2787,
+    "instrument": "Republic of Kazakhstan 4.875% USD notes due 14 Oct 2044 (XS1120709826)",
+    "as_of": "2026-09-29",
+    "source_url": "https://www.finanzen.net/anleihen/a1zq4c-kasachstan-anleihe"
+   },
+   "project_spread_pct": 2.15,
+   "project_spread_basis": "3-month LIBOR + 2.15% (2.9% after expiry of the CNPC guarantee) on the 2008 USD 7.5bn CDB/Bank of China syndicated loan to Asia Gas Pipeline LLP for the Kazakh section of the Central Asia-China gas pipeline (AidData record).",
+   "project_spread_source_url": "https://china.aiddata.org/projects/54489/",
+   "checked": "2026-12-05",
+   "note": "Moody's as_of is the article date (affirmation; last Moody's change 2024-09-09); S&P upgraded BBB- to BBB on 2026-08-21; Fitch as_of 2026-06-22 is the aggregator date, dknews.kz reported the affirmation on 2026-06-21, so the action was probably a few days earlier - no primary date seen; CIT 20% general (25% banks and gambling), PwC last reviewed 2026-07-23; Eurobond quote is the 2044 bond (~18y), not 10y; nearer-10y USD bonds exist (4.714% 2035, 5.5% 2037) but no dated yield found | Re-verified 2026-12-05, nothing changed | 2026-12-19: Eurobond - KASE shows only bid/offer 86.2890/89.9700 on 2026-12-18 (no yield), Deutsche Boerse page empty, finanzen.net could not be opened - yield kept from 2026-09-29; Trend 2026-12-05 (Fitch on Almaty) cites sovereign BBB/Stable; no rating action found for 9-19 Dec 2026; country not fully re-verified this week"
+  },
+  "KEN": {
+   "ratings": {
+    "moodys": {
+     "rating": "B3",
+     "outlook": "stable",
+     "as_of": "2026-01-27",
+     "source_url": "https://www.financialafrik.com/en/2026/01/31/moodys-upgrades-kenyas-sovereign-rating-to-b3-driven-by-strengthening-foreign-exchange-reserves/"
+    },
+    "sp": {
+     "rating": "B",
+     "outlook": "stable",
+     "as_of": "2026-08-21",
+     "source_url": "https://pdmo.treasury.go.ke/credit-ratings"
+    },
+    "fitch": {
+     "rating": "B-",
+     "outlook": "stable",
+     "as_of": "2026-07-17",
+     "source_url": "https://pdmo.treasury.go.ke/credit-ratings"
+    }
+   },
+   "corporate_tax_pct": 30,
+   "tax_source_url": "https://taxsummaries.pwc.com/kenya/corporate/taxes-on-corporate-income",
+   "eurobond": {
+    "yield_pct": 9.81,
+    "instrument": "Kenya 9.5% 2036 USD",
+    "as_of": "2026-12-10",
+    "source_url": "https://centralbank.go.ke/wp-content/uploads/documents/Weekly-CBK-Bulletin-December-11-2026.pdf"
+   },
+   "project_spread_pct": 3.0,
+   "project_spread_basis": "6-month LIBOR + 3% on China Eximbank's December 2015 USD 1.39bn buyer's credit to the Government of Kenya for Standard Gauge Railway Phase 2A (AidData record).",
+   "project_spread_source_url": "https://china.aiddata.org/projects/47025",
+   "checked": "2026-12-12",
+   "note": "Fully re-verified 2026-12-12. Moody's B3 stable since 27 Jan 2026 (fxempire; PDMO page https://pdmo.treasury.go.ke/node/124). S&P B stable: affirmation reported by kenyans.co.ke on 22 Aug 2026 (https://www.kenyans.co.ke/news/126405-sp-retains-kenyas-b-credit-rating-warns-rising-debt-costs-and-fiscal-risks), as_of 21 Aug 2026 kept. Fitch B- stable confirmed (fxempire, PDMO node/124), but the 17 Jul 2026 affirmation date could NOT be re-confirmed this run: the PDMO /credit-ratings page could not be opened and the pages reachable show the 23 Jan 2026 affirmation as Fitch's latest action - date kept from last week, treat as doubtful. No rating action found for 2-12 Dec 2026. CIT 30% per PwC (reviewed 17 Jul 2026). Project spread re-confirmed on the AidData record (6-month LIBOR + 3%). 2026-12-19: no rating action found for 9-19 Dec 2026. Eurobond yield refreshed from the CBK bulletin of 11 Dec 2026: 2036 bond 9.8113% on 10 Dec 2026 (9.961% on 3 Dec); bulletin of 18 Dec 2026 not found."
+  },
+  "KGZ": {
+   "ratings": {
+    "moodys": {
+     "rating": "B2",
+     "outlook": "stable",
+     "as_of": "2026-10-05",
+     "source_url": "https://www.fxempire.com/credit-ratings/kyrgyzstan"
+    },
+    "sp": {
+     "rating": "B+",
+     "outlook": "stable",
+     "as_of": "2025-03-28",
+     "source_url": "https://www.fxempire.com/credit-ratings/kyrgyzstan"
+    },
+    "fitch": {
+     "rating": "B",
+     "outlook": "stable",
+     "as_of": "2026-04-20",
+     "source_url": "https://economist.kg/ekonomika/2026/04/22/fitch-podtverdilo-reiting-kyrgyzstana-na-urovne-b-so-stabilnym-prognozom.md"
+    }
+   },
+   "corporate_tax_pct": 10,
+   "tax_source_url": "https://taxsummaries.pwc.com/kyrgyzstan/corporate/taxes-on-corporate-income",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-19",
+   "note": "Re-verified 2026-12-19: Moody's B2/stable (upgraded from B3 on 2026-10-05) and S&P B+/stable (initial assignment 2025-03-28, no later change) per aggregator (fxempire); Fitch B/stable affirmed 2026-04-20 (24.kg report of 2026-04-22 re-opened); Trend 2026-12-07 (https://www.trend.az/casia/kyrgyzstan/4254741.html) cites the same three levels; no rating action found for 9-19 Dec 2026; CIT 10% (PwC page re-read, last reviewed 2024-07-25); a tax package signed 2026-12-15 adds a 0.1% rate for activity carried out outside Kyrgyzstan but the report does not mention any change to the standard 10% rate (https://economist.kg/en/new-tax-rules-in-kyrgyzstan-what-will-change/); Eurobond: only USD sovereign bond is 7.75% due 3 Jun 2030 (XS3080755591); no dated yield quote found, left null; no documented project-loan margin found (AidData China Eximbank loans are fixed-rate 2% concessional; Kambarata-1/EBRD/World Bank financing seen is sovereign or concessional, no margin stated)"
+  },
+  "KOR": {
+   "ratings": {
+    "moodys": {
+     "rating": "Aa2",
+     "outlook": "stable",
+     "as_of": "2026-02-12",
+     "source_url": "https://countryeconomy.com/ratings/south-korea"
+    },
+    "sp": {
+     "rating": "AA",
+     "outlook": "stable",
+     "as_of": "2026-04-29",
+     "source_url": "https://www.heraldk.com/article/2026042901384456297"
+    },
+    "fitch": {
+     "rating": "AA-",
+     "outlook": "stable",
+     "as_of": "2026-05-15",
+     "source_url": "https://www.koreaherald.com/article/10738838"
+    }
+   },
+   "corporate_tax_pct": 25,
+   "tax_source_url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+   "eurobond": {
+    "yield_pct": 5.03,
+    "instrument": "Republic of Korea 1.0% USD notes due 16 Sep 2030 (US50064FAS39)",
+    "as_of": "2026-11-20",
+    "source_url": "https://www.finanzen.ch/obligationen/korea-_republikdl-notes_202030-obligation-2030-us50064fas39"
+   },
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-19",
+   "note": "Tax from PwC quick chart. Eurobond quote is the 2030 bond (~4y); no quote found for a ~10y USD bond. | no documented project-loan margin found | Re-verified 2026-12-19: S&P AA/stable maintained Wed 2026-04-29 (Korea Times, https://www.koreatimes.co.kr/economy/20260429/sp-maintains-koreas-rating-at-aa-with-stable-outlook; Korea Herald; korea.net 30 Apr). Fitch AA-/stable: Korea Herald article dated Fri 2026-05-15 reports an affirmation 'on Friday' - as_of moved from the 2026-01-30 affirmation (confirmed on korea.net 3 Feb 2026, https://www.korea.net/NewsFocus/Business/view?articleId=286856) to 2026-05-15; no change of rating/outlook. Moody's Aa2 on countryeconomy (copy of 2026-12-18), outlook stable per fxempire (last Moody's row 2025-10-14); the 2026-02-12 affirmation (Kyunghyang, https://www.khan.co.kr/en/article/202602122320007) was not re-opened this run (fetch blocked). Tax 25% on PwC quick chart (page copy of 2026-10-27, entry last reviewed 4 Jun 2026). Eurobond NOT refreshed: finanzen.ch page re-opened but still the 2026-11-20 copy (5.03% at 86.94); Deutsche Boerse shows no quote. No rating action found for 9-19 Dec."
+  },
+  "KWT": {
+   "ratings": {
+    "moodys": {
+     "rating": "A1",
+     "outlook": "stable",
+     "as_of": "2026-05-22",
+     "source_url": "https://www.cbk.gov.kw/en/cbk-news/announcements-and-press-releases/press-releases/2026/05/202605222100-moodys-affirms-state-of-kuwait-sovereign-credit-rating-at-a1-outlook-stable"
+    },
+    "sp": {
+     "rating": "AA-",
+     "outlook": "stable",
+     "as_of": "2026-11-20",
+     "source_url": "https://www.arabtimesonline.com/news/sp-affirms-kuwaits-aa-with-stable-outlook/"
+    },
+    "fitch": {
+     "rating": "AA-",
+     "outlook": "stable",
+     "as_of": "2026-08-07",
+     "source_url": "https://www.cbk.gov.kw/en/images/fitch-aug-2026-en-172004_v10_tcm10-172004.pdf"
+    }
+   },
+   "corporate_tax_pct": 15,
+   "tax_source_url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+   "eurobond": {
+    "yield_pct": 5.89,
+    "instrument": "Kuwait International Government Bond 6.198% 26-Oct-2036 USD",
+    "as_of": "2026-11-09",
+    "source_url": "https://fabsresearch.bankfab.com/ResearchPortal/Download/Index/1694"
+   },
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-19",
+   "note": "Fully re-verified 19 Dec 2026 (eurobond not refreshed). S&P affirmed AA-/stable: Al-Jarida article of 21 Nov 2026 (opened; action Fri 20 Nov per earlier Arab Times read; Arab Times page blocked this run). Moody's affirmed A1/stable (Arab News 24 May 2026, opened; as_of 22 May from the CBK release URL, action day not on the page). Fitch affirmed AA-/stable (Asharq Al-Awsat 9 Aug 2026; The National 8 Aug 'on Friday' = 7 Aug; both opened). No December 2026 action found (searches; MUFG Middle East Dailies 14-16 Dec). | Tax: PwC quick chart flat 15% (reviewed 22 Jul 2026). | Eurobond: KUWIB 6.198% 26-Oct-2036 at 5.89% mid YTM from FAB Securities MENA Credit Report of 9 Nov 2026 (as_of = report date); instrument was switched on 12 Dec 2026 from KUWIB 5.509% Jul-2036. 19 Dec: FAB page blocked, no newer quote found - block unchanged, quote >1 month old. | no documented project-loan margin found"
+  },
+  "LBN": {
+   "ratings": {
+    "moodys": {
+     "rating": "C",
+     "outlook": "stable",
+     "as_of": "2026-11-28",
+     "source_url": "https://english.aawsat.com/business/5346913-moodys-lebanon-rating-unlikely-change-debt-restructuring-completed"
+    },
+    "sp": {
+     "rating": "SD",
+     "outlook": null,
+     "as_of": "2026-02-13",
+     "source_url": "https://www.lbcgroup.tv/news/economy/905529/lebanons-local-currency-credit-rating-upgraded-to-ccc-with-stable-outl/en"
+    },
+    "fitch": null
+   },
+   "corporate_tax_pct": 17,
+   "tax_source_url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-19",
+   "note": "Fully re-verified 19 Dec 2026. In default on Eurobonds since March 2020. Moody's issuer rating C, stable outlook, restated Sat 28 Nov 2026 (Asharq Al-Awsat 29 Nov, re-read; not described as a formal affirmation). S&P foreign-currency SD kept when the local-currency rating was raised to CCC+ (stable) on Fri 13 Feb 2026 (L'Orient Today, re-read; LBCI); no outlook on SD. Fitch stopped rating Lebanon in July 2024. No December 2026 action found. | Tax: PwC quick chart 17% (reviewed 1 Jul 2026). | Eurobond: defaulted bonds trade on price, no meaningful yield; null. | no documented project-loan margin found"
+  },
+  "LBR": {
+   "ratings": {
+    "moodys": null,
+    "sp": null,
+    "fitch": null
+   },
+   "corporate_tax_pct": 25,
+   "tax_source_url": "https://taxsummaries.pwc.com/republic-of-liberia/corporate/taxes-on-corporate-income",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-05",
+   "note": "re-verified 2026-12-05: unrated by Moody's/S&P/Fitch (tradingeconomics Liberia rating page lists no agency rating; not confirmed on agency sites); tax 25% general CIT rate per PwC summary (last reviewed 24 Sep 2026) and PwC quick chart; KPMG note on the draft 2026 budget shows no change to the general rate (only a proposed 2% presumptive tax on major concessions); no USD sovereign eurobond known; | no documented project-loan margin found (not re-searched this run: search budget exhausted)"
+  },
+  "LBY": {
+   "ratings": {
+    "moodys": null,
+    "sp": null,
+    "fitch": null
+   },
+   "corporate_tax_pct": 20,
+   "tax_source_url": "https://taxsummaries.pwc.com/libya/corporate/taxes-on-corporate-income",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-05",
+   "note": "unrated (Wikipedia rating list: unrated, Fitch withdrew its Libya ratings; tradingeconomics page shows no agency row; theglobaleconomy still lists old withdrawn BB/B values) | no USD sovereign bond quote found (not among africaneurobonds.com issuers); no documented project-loan margin found | Re-verified 2026-12-05: tax flat 20% per PwC Libya page (reviewed 2026-05-31; PwC pages do not mention the Jihad tax surcharge), Damodaran Jan 2026 table agrees. | 2026-12-19: one combined news search for tax changes returned nothing for Libya; search budget then exhausted."
+  },
+  "LKA": {
+   "ratings": {
+    "moodys": {
+     "rating": "Caa1",
+     "outlook": "stable",
+     "as_of": "2026-08-24",
+     "source_url": "https://hirunews.lk/english/484909/moodys-affirms-sri-lankas-caa1-rating"
+    },
+    "sp": {
+     "rating": "B-",
+     "outlook": "stable",
+     "as_of": "2026-11-27",
+     "source_url": "https://www.newswire.lk/5itj"
+    },
+    "fitch": {
+     "rating": "B-",
+     "outlook": "stable",
+     "as_of": "2026-09-22",
+     "source_url": "https://www.ft.lk/top-story/Fitch-upgrades-Sri-Lanka/26-797647"
+    }
+   },
+   "corporate_tax_pct": 30,
+   "tax_source_url": "https://tradingeconomics.com/sri-lanka/corporate-tax-rate",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-05",
+   "note": "S&P upgraded CCC+ to B- (stable) on 2026-11-27 (newswire.lk 2026-11-27 and Daily FT 2026-11-28, both opened); Fitch upgraded CCC+ to B- on 2026-09-22; Moody's affirmed Caa1/stable 2026-08-24 (not re-checked this week - search budget ran out, a Moody's follow-up action cannot be ruled out); tax rate from aggregator (Sri Lanka not on the PwC quick chart); Eurobond: USD restructured bonds trade (e.g. 3.6% step-up due 2035, XS2966242179) but no dated quote found | no documented project-loan margin found (AidData China Eximbank loans seen are fixed-rate 2%) | 2026-12-12: Moody's Caa1/stable affirmation of 2026-08-24 re-read (Ada Derana); search results show no later Moody's action; nothing else re-checked"
+  },
+  "LSO": {
+   "ratings": {
+    "moodys": null,
+    "sp": null,
+    "fitch": {
+     "rating": "B",
+     "outlook": "stable",
+     "as_of": "2025-06-09",
+     "source_url": "https://www.fxempire.com/credit-ratings/lesotho"
+    }
+   },
+   "corporate_tax_pct": 25,
+   "tax_source_url": "https://www.lena.gov.ls/rsl-highlights-reduced-corporate-tax-to-spur-investment-job-creation/",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-11-28",
+   "note": "Fitch only (Moody's, S&P not rated per fxempire); B/stable confirmed 2026-11-28 on fxempire and Wikipedia list (as_of 2025-06-09 from Wikipedia); APRM mid-2026 review and a cbonds headline indicate a 2026 affirmation at B/stable but its date could not be opened, as_of kept; tax 25% standard (10% manufacturing/agriculture) from government news agency, 25% confirmed on tradingeconomics (citing the revenue authority); 2026/27 budget speech announces no rate change; no traded USD sovereign eurobond known; | no documented project-loan margin found"
+  },
+  "MAR": {
+   "ratings": {
+    "moodys": {
+     "rating": "Ba1",
+     "outlook": "positive",
+     "as_of": "2026-03-06",
+     "source_url": "https://www.financialafrik.com/en/2026/03/07/moodys-upgrades-moroccos-outlook-to-positive-ba1-rating-confirmed/"
+    },
+    "sp": {
+     "rating": "BBB-",
+     "outlook": "stable",
+     "as_of": "2026-03-27",
+     "source_url": "https://www.financialafrik.com/en/2026/03/28/morocco-maintains-its-sovereign-rating-bbb-a-3-with-stable-outlook-despite-risks-related-to-conflict-in-the-middle-east-sp-global-ratings"
+    },
+    "fitch": {
+     "rating": "BB+",
+     "outlook": "stable",
+     "as_of": "2026-09-17",
+     "source_url": "https://boursenews.ma/article/marches/fitch-maintient-note-maroc-bb-plus-perspective-stable"
+    }
+   },
+   "corporate_tax_pct": 35,
+   "tax_source_url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+   "eurobond": {
+    "yield_pct": 6.28,
+    "instrument": "Morocco 6.5% USD due 8 Sep 2033 (XS2595028700)",
+    "as_of": "2026-12-04",
+    "source_url": "https://www.africaneurobonds.com/learn/morocco/6-5-percent-2033/"
+   },
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-19",
+   "note": "tax: PwC headline 35 is the rate for large companies (profits >= MAD 100m; 20% below, 40% banks/insurers; PwC reviewed 2026-04-30); Eurobond yield = mid of indicative bid/ask yields (africaneurobonds.com close, aggregator), next USD line is 2042. | no documented project-loan margin found | Re-verified in full 2026-12-19: Moody's Ba1, outlook stable->positive 2026-03-06 (le360, fxempire); S&P affirmed BBB-/A-3 stable 2026-03-27 (Finance Ministry news item fiche 7604; tradingeconomics agrees on BBB- stable); Fitch BB+ stable maintained (hespress 2026-09-20; exact action day 2026-09-17 as stored, boursenews page not reopened); no rating action found for 9-19 Dec. Tax: Finance Law 2027 published in the Bulletin Officiel (11 Dec 2026 per Le Matin 2026-12-15) leaves the 35%/20% rates unchanged and extends the 40% rate to hydrocarbon importers/distributors with profits >= MAD 100m and to cement importers/manufacturers. Eurobond yield NOT refreshed: bond page available only as a 4 Dec copy; the site's Morocco price page shows a 17 Dec close of 100.851/101.601 but no yield, so the 4 Dec yield is kept. Project-loan margin searched again, none documented."
+  },
+  "MDG": {
+   "ratings": {
+    "moodys": null,
+    "sp": {
+     "rating": "B-",
+     "outlook": "stable",
+     "as_of": "2026-07-27",
+     "source_url": "https://newsmada.com/?p=190149"
+    },
+    "fitch": null
+   },
+   "corporate_tax_pct": 20,
+   "tax_source_url": "https://taxsummaries.pwc.com/madagascar/corporate/taxes-on-corporate-income",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-19",
+   "note": "Fully re-verified 2026-12-19. S&P B- stable: CreditWatch negative lifted 23 Jan 2026 (tradingeconomics, fxempire, re-opened); maintained in report updated 27 Jul 2026 (newsmada 4 Aug 2026; https://www.lexpress.mg/2026/08/notation-de-lagence-s-global-ratings-la.html). No later S&P action found; not rated by Moody's/Fitch (fxempire NR). CIT (IR) 20% per PwC (page last reviewed 18 Nov 2025). 2027 finance law adopted by the National Assembly on 11 Dec 2026 with 22 amendments (https://newsmada.com/2026/12/11/assemblee-nationale-la-loi-de-finances-2027-adoptee-avec-22-amendements/; changes reported to the minimum tax and the IRCM rate, diesel tax); no change to the 20% IR rate reported; Senate vote/promulgation not seen - law text not opened. No traded USD sovereign bond. | no documented project-loan margin found"
+  },
+  "MLI": {
+   "ratings": {
+    "moodys": {
+     "rating": "Caa2",
+     "outlook": "negative",
+     "as_of": "2026-05-29",
+     "source_url": "https://dabafinance.com/en/news/moodys-mali-sovereign-rating-outlook-negative-caa2-security-bamako"
+    },
+    "sp": null,
+    "fitch": null
+   },
+   "corporate_tax_pct": 30,
+   "tax_source_url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/countrytaxrates.html",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-05",
+   "note": "re-verified 2026-12-05: Moody's only - Caa2 affirmed, outlook stable to negative on 2026-05-29 (Daba Finance and allAfrica, both opened); tradingeconomics lists Moody's Caa2 negative only, no S&P/Fitch; tax 30% per Damodaran country tax table (PwC-sourced, Jan 2026 update; opened), Mali not on PwC quick chart; no USD sovereign eurobond known; no rating action or tax change found for 25 Nov-5 Dec (limited search) | no documented project-loan margin found (not re-searched this run)"
+  },
+  "MOZ": {
+   "ratings": {
+    "moodys": {
+     "rating": "Caa3",
+     "outlook": "stable",
+     "as_of": "2026-09-18",
+     "source_url": "https://clubofmozambique.com/news/moodys-downgrades-mozambiques-foreign-currency-ratings-to-caa3-maintains-stable-outlook/"
+    },
+    "sp": {
+     "rating": "CCC",
+     "outlook": "negative",
+     "as_of": "2026-09-25",
+     "source_url": "https://www.theasianbanker.com/updates-and-articles/mozambique-downgraded-to-ccc-as-debt-restructuring-risk-rises"
+    },
+    "fitch": {
+     "rating": "CC",
+     "outlook": null,
+     "as_of": "2026-07-24",
+     "source_url": "https://clubofmozambique.com/news/fitch-affirms-mozambique-at-cc/"
+    }
+   },
+   "corporate_tax_pct": 32,
+   "tax_source_url": "https://taxsummaries.pwc.com/mozambique/corporate/taxes-on-corporate-income",
+   "eurobond": {
+    "yield_pct": 10.935,
+    "instrument": "Mozambique 9% USD due 15 Sep 2031 (XS2051203862)",
+    "as_of": "2026-12-18",
+    "source_url": "https://www.africaneurobonds.com/learn/mozambique/9-percent-2031/"
+   },
+   "project_spread_pct": 1.9,
+   "project_spread_basis": "LIBOR + 190 bps on the 2017 14-year syndicated project loan (incl. ICBC USD 200m) to Corredor Logistico Integrado de Nacala (Vale/Mitsui) for the Nacala Corridor railway and port (AidData record).",
+   "project_spread_source_url": "https://china.aiddata.org/projects/57652/",
+   "checked": "2026-12-05",
+   "note": "distressed, restructuring risk; fully re-verified 2026-12-05: S&P cut foreign-currency rating CCC+ -> CCC (negative) on 2026-09-25 (The Asian Banker 2026-10-01, fxempire table agrees); Moody's Caa2 -> Caa3/stable, date = Friday before 2026-09-21 press report (Club of Mozambique); Fitch affirmed CC on 2026-07-24, no outlook assigned at CC; fxempire/Wikipedia tables are stale for Moody's and Fitch; no newer action found; tax 32% (PwC, reviewed 2026-08-11); project spread confirmed on AidData record 57652; Eurobond yield = mid of indicative bid/ask yields 11.20/10.67 at 18 Dec 2026 close (yield refresh only 2026-12-19) (africaneurobonds.com, aggregator). Only USD sovereign bond; amortising, under 5y."
+  },
+  "MRT": {
+   "ratings": {
+    "moodys": null,
+    "sp": null,
+    "fitch": null
+   },
+   "corporate_tax_pct": 25,
+   "tax_source_url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-19",
+   "note": "unrated (Bpifrance country sheet Jan 2026: S&P/Moody's/Fitch -/-/-) | no USD sovereign bond quote found; no documented project-loan margin found | Re-verified in full 2026-12-19: Bpifrance sheet 01/2026 still shows -/-/- and tradingeconomics rating page shows no agency rows, no new rating found in searches; tax 25 on PwC quick chart (PwC reviewed 2026-08-07); no CIT rate change seen in 2027 budget coverage; project-loan margin searched again, none documented."
+  },
+  "MUS": {
+   "ratings": {
+    "moodys": {
+     "rating": "Baa3",
+     "outlook": "negative",
+     "as_of": "2025-01-30",
+     "source_url": "https://www.fxempire.com/credit-ratings/mauritius"
+    },
+    "sp": null,
+    "fitch": null
+   },
+   "corporate_tax_pct": 15,
+   "tax_source_url": "https://taxsummaries.pwc.com/mauritius/corporate/taxes-on-corporate-income",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-05",
+   "note": "Re-verified 2026-12-05. Moody's Baa3 negative (outlook set 30 Jan 2025, confirmed on fxempire) maintained in Moody's statement of 26 Jun 2026 (https://fr.allafrica.com/stories/202606290489.html, not re-opened); no later action found. S&P null: S&P withdrew its Mauritius ratings (tradingeconomics shows blank S&P row dated 18 Mar 2026 after BBB-/stable of Jul 2023; fxempire shows NR). Not rated by Fitch (fxempire NR). No USD sovereign eurobond found (not re-checked against a debt-office source this run). CIT 15% flat rate per PwC (reviewed 15 Jun 2026; plus CSR/levies/fair share contribution). | no documented project-loan margin found"
+  },
+  "MWI": {
+   "ratings": {
+    "moodys": null,
+    "sp": null,
+    "fitch": null
+   },
+   "corporate_tax_pct": 30,
+   "tax_source_url": "https://taxsummaries.pwc.com/malawi/corporate/taxes-on-corporate-income",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-11-28",
+   "note": "unrated by the three agencies (absent from all three tables of the Wikipedia list, re-checked 2026-11-28); no traded USD sovereign eurobond known; Tax: PwC (last reviewed 21 Apr 2023, re-opened 2026-11-28): 30% locally incorporated companies, 35% branches of foreign companies | no documented project-loan margin found"
+  },
+  "NAM": {
+   "ratings": {
+    "moodys": {
+     "rating": "B1",
+     "outlook": "stable",
+     "as_of": "2026-12-17",
+     "source_url": "https://www.intellinews.com/moodys-ends-namibias-positive-credit-outlook-affirms-b1-sovereign-rating/"
+    },
+    "sp": null,
+    "fitch": {
+     "rating": "BB-",
+     "outlook": "stable",
+     "as_of": "2026-11-14",
+     "source_url": "https://dmarketforces.com/fitch-affirms-namibia-at-bb-with-stable-outlook-2/"
+    }
+   },
+   "corporate_tax_pct": 30,
+   "tax_source_url": "https://www.pwc.com/na/en/assets/pdf/namibia-tax-reference-and-rate-card-2026-september.pdf",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-19",
+   "note": "not rated by S&P; Moody's affirmed B1 and revised outlook positive -> stable on 2026-12-17 (IntelliNews 2026-12-18; cbonds https://cbonds.com/news/4238121/ gives action date 17 Dec; newswire brief timestamped 2026-12-17; not seen on a Moody's page); Fitch affirmed BB-/stable, as_of is press-report date 2026-11-14 (MarketForces Africa re-opened 2026-12-19; action date not stated); fully re-verified 2026-12-19; tax: 30% for years starting on/after 2025-01-01 (PwC tax summary reviewed 2026-07-16; PwC Namibia rate card Sept 2026: cut to 28% proposed, not yet enacted); only USD eurobond (USD 750m) redeemed Oct 2025 (mg.co.za 2025-11-04), no new USD bond known (absence not re-searched 2026-12-19, search budget exhausted). | no documented project-loan margin found"
+  },
+  "NER": {
+   "ratings": {
+    "moodys": {
+     "rating": "Caa3",
+     "outlook": "stable",
+     "as_of": "2024-02-16",
+     "source_url": "https://dabafinance.com/en/news/moodys-downgrades-nigers-ratings-to-caa3-changes-outlook-to-stable"
+    },
+    "sp": null,
+    "fitch": null
+   },
+   "corporate_tax_pct": 30,
+   "tax_source_url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/countrytaxrates.html",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-05",
+   "note": "re-verified 2026-12-05: Moody's only - downgraded Caa2 to Caa3, outlook negative to stable; as_of is the date of the Daba article (16 Feb 2024, opened; exact action date not given); a periodic review at end Jan 2026 kept Caa3 stable (capmad, exact date not stated); tradingeconomics shows Caa3 stable, no S&P/Fitch; fxempire table is stale (stops at Caa2 negative, Oct 2023); tax 30% per Damodaran country tax table (PwC-sourced, Jan 2026 update; opened), Niger not on PwC quick chart; no USD sovereign eurobond known; no rating action or tax change found for 25 Nov-5 Dec (limited search) | no documented project-loan margin found (not re-searched this run)"
+  },
+  "NGA": {
+   "ratings": {
+    "moodys": {
+     "rating": "B3",
+     "outlook": "positive",
+     "as_of": "2026-08-28",
+     "source_url": "https://nairametrics.com/2026/08/29/moodys-turns-positive-on-nigeria-as-reserves-strengthen-affirms-b3-rating/"
+    },
+    "sp": {
+     "rating": "B",
+     "outlook": "stable",
+     "as_of": "2026-05-15",
+     "source_url": "https://nairametrics.com/2026/05/16/sp-upgrades-nigerias-credit-rating-to-b-on-tinubu-reforms-fx-gains/"
+    },
+    "fitch": {
+     "rating": "B",
+     "outlook": "positive",
+     "as_of": "2026-10-09",
+     "source_url": "https://nairametrics.com/2026/10/10/fitch-revises-nigerias-credit-outlook-to-positive-affirms-b-rating/"
+    }
+   },
+   "corporate_tax_pct": 30,
+   "tax_source_url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+   "eurobond": {
+    "yield_pct": 8.61,
+    "instrument": "Nigeria 8.6308% USD due 13 Jan 2036 (XS3218072919)",
+    "as_of": "2026-12-11",
+    "source_url": "https://www.africaneurobonds.com/learn/nigeria/8-6308-percent-2036/"
+   },
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-19",
+   "note": "re-verified 2026-12-19: Fitch B positive (outlook revised 2026-10-09), Moody's B3 positive (2026-08-28), S&P B stable (upgrade 2026-05-15) - confirmed on africaneurobonds.com Nigeria prices page (17 Dec 2026 close) and its issuer guide, which cites the agency releases; no December action seen (search budget ran out, limited search); tax 30% is the large-company rate (small companies 0%), PwC Nigeria summary and quick chart (last reviewed 29 May 2026). Eurobond NOT refreshed 2026-12-19: stored 8.61% is the mid of indicative bid/ask yields 8.670/8.550 at the 11 Dec 2026 close (africaneurobonds.com bond page, aggregator); the 17 Dec 2026 close price is lower (98.468/99.218 vs 99.75/100.50) but no yield is shown for it, so the current yield is somewhat higher than stored; DMO daily sheets for 14-16 Dec 2026 exist (dmo.gov.ng items 6200-6204) but the PDF/XLSX files could not be opened. | no documented project-loan margin found (not re-searched this run: search budget exhausted)"
+  },
+  "OMN": {
+   "ratings": {
+    "moodys": {
+     "rating": "Baa3",
+     "outlook": "stable",
+     "as_of": "2025-07-10",
+     "source_url": "https://www.fxempire.com/credit-ratings/oman"
+    },
+    "sp": {
+     "rating": "BBB-",
+     "outlook": "stable",
+     "as_of": "2026-09-25",
+     "source_url": "https://www.thenationalnews.com/business/economy/2026/09/26/omans-economy-to-grow-35-in-2026-on-favourable-trade-logistics-sp-says/"
+    },
+    "fitch": {
+     "rating": "BBB-",
+     "outlook": "positive",
+     "as_of": "2026-12-04",
+     "source_url": "https://timesofoman.com/article/179936-fitch-revises-omans-outlook-to-positive-affirms-its-rating-at-bbb"
+    }
+   },
+   "corporate_tax_pct": 15,
+   "tax_source_url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+   "eurobond": {
+    "yield_pct": 5.2,
+    "instrument": "Oman generic 10Y sovereign yield (ADCB Asset Management GCC Weekly, Bloomberg data; specific bond not named)",
+    "as_of": "2026-08-26",
+    "source_url": "https://www.adcb.com/en/multimedia/pdfs/2026/september/the-gcc-weekly-market-view-asset-august-27.pdf"
+   },
+   "project_spread_pct": 1.4,
+   "project_spread_basis": "Reported SOFR + 1.4% on the 2023 16-year project loan from Bank of China, Bank Muscat and Standard Chartered to Sembcorp Jinko Shine for the 500 MW Manah II solar IPP (AidData record).",
+   "project_spread_source_url": "https://china.aiddata.org/projects/108744",
+   "checked": "2026-12-05",
+   "note": "19 Dec 2026: no new action found (searches; tradingeconomics shows S&P BBB-/stable, Moody's Baa3/stable). Fitch revised outlook to positive, affirmed BBB- on 4 Dec 2026 (recorded 5 Dec). Moody's Baa3/stable (upgrade 10 Jul 2025); S&P BBB-/stable affirmed 25 Sep 2026. | Tax: PwC quick chart 15% (reviewed 7 Jul 2026); 3% for qualifying SMEs. | Eurobond: generic 10Y yield, bond not named, quote >3 months old (26 Aug 2026); 19 Dec: ADCB lists GCC weeklies dated 11 and 17 Dec 2026 but the PDFs could not be opened (fetch blocked), block unchanged. | Project spread: AidData page not re-fetched, value left as stored."
+  },
+  "PAK": {
+   "ratings": {
+    "moodys": {
+     "rating": "B3",
+     "outlook": "stable",
+     "as_of": "2026-08-24",
+     "source_url": "https://www.fxempire.com/macro/credit-ratings/pakistan"
+    },
+    "sp": {
+     "rating": "B",
+     "outlook": "stable",
+     "as_of": "2026-07-22",
+     "source_url": "https://www.fxempire.com/macro/credit-ratings/pakistan"
+    },
+    "fitch": {
+     "rating": "B-",
+     "outlook": "stable",
+     "as_of": "2026-04-13",
+     "source_url": "https://www.dawn.com/news/1991344"
+    }
+   },
+   "corporate_tax_pct": 29,
+   "tax_source_url": "https://taxsummaries.pwc.com/pakistan/corporate/taxes-on-corporate-income",
+   "eurobond": {
+    "yield_pct": 9.24,
+    "instrument": "Islamic Republic of Pakistan 7.875% USD bonds due 31 Mar 2036 (USY8793YAL66)",
+    "as_of": "2026-12-11",
+    "source_url": "https://www.finanzen.ch/obligationen/7_875-pakistan-islamische-republik-obligation-2036-usy8793yal66"
+   },
+   "project_spread_pct": 3.7,
+   "project_spread_basis": "6-month LIBOR + 3.7% (reset to daily simple SOFR + 3.7% from July 2023) on China Eximbank's October 2015 USD 1.6bn 14-year loan to Port Qasim Electric Power Co for the Port Qasim 2x660 MW power project (AidData record).",
+   "project_spread_source_url": "https://china.aiddata.org/projects/52904",
+   "checked": "2026-12-05",
+   "note": "CIT 29% plus super tax of up to 10% on high incomes; Moody's upgraded Caa1 to B3 on 2026-08-24; S&P upgraded B- to B on 2026-07-22; Fitch affirmed B- on 2026-04-13 (Dawn) | Re-verified 2026-12-05: Moody's (Express Tribune 2026-08-24), S&P rating and date (Express Tribune 2026-07-23; the article does not state the outlook - 'stable' rests on last week's aggregator reading, aggregator page blocked today), Fitch (Dawn), CIT 29% (PwC quick chart; country page blocked) and AidData record re-read, nothing changed; Eurobond: no fresher quote - comdirect shows 9.389% but calculated 2026-10-25 (older than the stored quote), bondblox shows an undated 9.21% - yield kept from 2026-11-11; the stored 8.7631% sits well below both and should be re-checked when finanzen.net opens | 2026-12-12: Eurobond refreshed from finanzen.ch - 9.24% on 2026-12-11 (bid 90.41 / ask 91.49); finanzen.net still shows the old 8.7631% of 2026-11-11, so source switched for the same bond; the new figure is in line with the comdirect and bondblox readings noted earlier; S&P 'stable' outlook now confirmed by Dawn 2026-07-22 (https://www.dawn.com/news/2017530); no rating action found for 2-12 Dec 2026; country not fully re-verified this week"
+  },
+  "PER": {
+   "ratings": {
+    "moodys": {
+     "rating": "Baa1",
+     "outlook": "stable",
+     "as_of": "2026-09-17",
+     "source_url": "https://infomercado.pe/moodys-mantiene-calificacion-baa1-de-peru-con-perspectiva-estable/"
+    },
+    "sp": {
+     "rating": "BBB-",
+     "outlook": "stable",
+     "as_of": "2024-12-19",
+     "source_url": "https://sovereign-credit-reports.pages.dev/Peru_Credit_Report.html"
+    },
+    "fitch": {
+     "rating": "BBB",
+     "outlook": "stable",
+     "as_of": "2025-10-30",
+     "source_url": "https://gestion.pe/economia/fitch-ratings-ratifica-grado-de-inversion-de-peru-que-argumento-la-calificadora-noticia/"
+    }
+   },
+   "corporate_tax_pct": 29.5,
+   "tax_source_url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+   "eurobond": {
+    "yield_pct": 5.7339,
+    "instrument": "Republic of Peru 8.75% USD global bonds due 21 Nov 2033 (US715638AP79)",
+    "as_of": "2026-11-06",
+    "source_url": "https://www.finanzen.net/anleihen/816742-peru-anleihe"
+   },
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-11-21",
+   "note": "Moody's affirmed Baa1/stable 2026-09-17 (press report); Fitch as_of is the 2025-10-30 affirmation (a later 2026 Fitch affirmation not found); S&P BBB-/stable confirmed current by Aug 2026 Andina report, as_of is the latest dated action found. Tax from PwC quick chart. Eurobond quote is the 2033 bond (~7y). | no documented project-loan margin found | 2026-12-19: Eurobond NOT refreshed - finanzen.net page re-opened but still the 2026-11-06 copy (5.7339%); finanzen.ch shows 5.91% dated 2026-07-29 (older); divvydiary 6.18% at 114.83 is undated - not used. The stored quote is 6 weeks old and undated secondary pages point to a somewhat higher yield now. No rating action found for 9-19 Dec (search-result titles only); countryeconomy still shows Baa1/BBB-/BBB."
+  },
+  "PHL": {
+   "ratings": {
+    "moodys": {
+     "rating": "Baa2",
+     "outlook": "stable",
+     "as_of": "2026-08-24",
+     "source_url": "https://business.inquirer.net/607408/moodys-affirms-philippines-baa2-rating"
+    },
+    "sp": {
+     "rating": "BBB+",
+     "outlook": "stable",
+     "as_of": "2026-04-08",
+     "source_url": "https://fxempire.com/macro/credit-ratings/philippines"
+    },
+    "fitch": {
+     "rating": "BBB",
+     "outlook": "negative",
+     "as_of": "2026-04-20",
+     "source_url": "https://www.philstar.com/headlines/2026/04/21/2522474/fitch-turns-negative-philippines-credit-downgrade-possible"
+    }
+   },
+   "corporate_tax_pct": 25,
+   "tax_source_url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+   "eurobond": {
+    "yield_pct": 5.288,
+    "instrument": "Republic of the Philippines 9.5% USD global bonds due 2 Feb 2030 (US718286AY36)",
+    "as_of": "2026-12-18",
+    "source_url": "https://www.finanzen.net/anleihen/a0dx08-philippinen-anleihe"
+   },
+   "project_spread_pct": 3.0,
+   "project_spread_basis": "LIBOR + 3% on China Development Bank's January 2010 USD 493m 11.5-year buyer's credit to GNPower Mariveles Coal Plant Ltd for the 632 MW Mariveles power plant (AidData record).",
+   "project_spread_source_url": "https://china.aiddata.org/projects/63960/",
+   "checked": "2026-11-11",
+   "note": "Moody's affirmed Baa2/stable on Mon 2026-08-24 per Inquirer; S&P outlook cut positive->stable (2026-04-08) and Fitch stable->negative (2026-04-20) per fxempire, Fitch also per Philstar 21 Apr 2026. Inquirer 4 Dec 2026 (https://business.inquirer.net/623945/ph-credit-downgrade-risk-looms) reports downgrade risk but no new action. Eurobond quote is the 2030 bond (~3y); no quote found for a ~10y USD bond. | 2026-12-19: Eurobond refreshed from the same finanzen.net page (Quotrix): yield to maturity 5.288%, quote 2026-12-18 21:09 (price 110.72; page computes the yield from 111.86 of 18 Dec) - was 4.9884% on 2026-09-14. Tax 25% on PwC quick chart (page copy of 2026-10-27). No rating action found for 9-19 Dec (search-result titles only); rating pages and AidData record not re-opened this run (fetch blocked), so checked date kept."
+  },
+  "PSE": {
+   "ratings": {
+    "moodys": null,
+    "sp": null,
+    "fitch": null
+   },
+   "corporate_tax_pct": 15,
+   "tax_source_url": "https://taxsummaries.pwc.com/palestinian-territories/corporate/taxes-on-corporate-income",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-05",
+   "note": "19 Dec 2026: tax re-read on PwC quick chart (15%; 20% telecom/monopoly; reviewed 12 Aug 2026); otherwise not re-searched, checked date kept. | Earlier note: Unrated by Moody's/S&P/Fitch (not in the countryeconomy.com sovereign ratings table, opened 5 Dec 2026; no primary confirmation). | Tax re-verified 5 Dec 2026: PwC Palestinian territories page (last reviewed 12 Aug 2026) 15% standard; 20% for telecommunication and franchise/monopoly companies. | Eurobond: no traded USD sovereign bond found (not confirmed by a primary source). | no documented project-loan margin found"
+  },
+  "QAT": {
+   "ratings": {
+    "moodys": {
+     "rating": "Aa2",
+     "outlook": "stable",
+     "as_of": "2026-05-22",
+     "source_url": "https://www.cnbcarabia.com/152616/2026/23/05/وكالة-موديز-تثبت-تصنيف-قطر-الائتماني-عند-درجة-Aa2-مع-نظرة-مستقبلية-مستقرة"
+    },
+    "sp": {
+     "rating": "AA",
+     "outlook": "stable",
+     "as_of": "2026-11-04",
+     "source_url": "https://www.tradingview.com/news/reuters.com,2026-11-04:newsml_ZawPxjfj:0-zawya-s-p-affirms-qatar-s-aa-a-1-credit-rating-maintains-stable-outlook/"
+    },
+    "fitch": {
+     "rating": "AA",
+     "outlook": "negative",
+     "as_of": "2026-09-04",
+     "source_url": "https://www.aljazeera.com/economy/2026/9/5/fitch-removes-qatar-from-rating-watch-as-lng-risks-ease"
+    }
+   },
+   "corporate_tax_pct": 10,
+   "tax_source_url": "https://taxsummaries.pwc.com/qatar/corporate/taxes-on-corporate-income",
+   "eurobond": {
+    "yield_pct": 4.79,
+    "instrument": "Qatar generic 10Y sovereign yield (ADCB Asset Management GCC Weekly, Bloomberg data; specific bond not named)",
+    "as_of": "2026-08-26",
+    "source_url": "https://www.adcb.com/en/multimedia/pdfs/2026/september/the-gcc-weekly-market-view-asset-august-27.pdf"
+   },
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-12",
+   "note": "19 Dec 2026: no rating action in MUFG Middle East Dailies 14-16 Dec or searches; eurobond not refreshed (ADCB lists GCC weeklies dated 11 and 17 Dec 2026 but the PDFs could not be opened (fetch blocked); MUFG gives only price/spread moves for QATAR 36s); checked date kept. | Fully re-verified 12 Dec 2026 (eurobond not refreshed, project spread not re-searched). Moody's Aa2/stable: report issued Fri 22 May 2026 (CNBC Arabia, re-read). Fitch AA/negative: Rating Watch Negative removed, announced Fri 4 Sep 2026 (Al Jazeera 5 Sep, re-read; Arab News 6 Sep; FAB MENA Credit Report 9 Nov 2026). S&P AA/A-1+ stable: Zawya headline seen again in search results but page blocked (robots), so the 4 Nov 2026 date is still not confirmed on an opened page; earlier S&P affirmation AA/stable reported 15 Mar 2026 (The Peninsula, opened); countryeconomy lists S&P AA. No sovereign action 20 Nov-8 Dec 2026 in the GCMA market archive (only Moody's scoring of Qatar's green financing framework, 3 Dec) nor in MUFG Middle East Dailies 30 Nov-9 Dec; Search budget ran out before a dedicated 2-12 Dec 2026 news search; nothing newer found. | Tax: PwC Qatar page (last reviewed 17 Sep 2026; cached copy) flat 10%; minimum 35% for oil operations / pre-2010 special agreements. | Eurobond: not refreshed, block unchanged - 4.79% re-read in ADCB GCC Weekly 27 Aug 2026 (data to 26 Aug; generic 10Y, bond not named; >3 months old). ADCB lists GCC weeklies to 27 Nov 2026 but the PDFs could not be opened (fetch blocked); tradingeconomics Qatar 10Y series stops in Feb 2023; MUFG 30 Nov 2026 gives only a price for QATAR 36s (high 97.25), no yield. | no documented project-loan margin found (not re-searched)"
+  },
+  "ROU": {
+   "ratings": {
+    "moodys": {
+     "rating": "Baa3",
+     "outlook": "negative",
+     "as_of": "2026-08-07",
+     "source_url": "https://www.romania-insider.com/moodys-keeps-ro-rating-aug-2026"
+    },
+    "sp": {
+     "rating": "BBB-",
+     "outlook": "negative",
+     "as_of": "2026-10-02",
+     "source_url": "https://agerpres.ro/english/2026/10/03/standard-poor-s-affirms-romania-bbb--a-3-ratings-outlook-negative--1599689"
+    },
+    "fitch": {
+     "rating": "BBB-",
+     "outlook": "negative",
+     "as_of": "2026-07-31",
+     "source_url": "https://agerpres.ro/english/2026/08/01/fitch-affirms-romania-at-bbb--outlook-negative--1581464"
+    }
+   },
+   "corporate_tax_pct": 16,
+   "tax_source_url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+   "eurobond": {
+    "yield_pct": 7.21,
+    "instrument": "Romania 7.5% USD notes due 10 Feb 2037 (XS2999564581)",
+    "as_of": "2026-12-18",
+    "source_url": "https://www.finanzen.at/anleihen/rumaeniendl-med-term_nts_202537regs-anleihe-2037-xs2999564581"
+   },
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-12",
+   "note": "Fitch date inferred as Friday 31 Jul 2026 from an article dated 1 Aug. Tax from PwC quick chart | no documented project-loan margin found | Re-verified in full 2026-12-12: Moody's Baa3/negative affirmed 7 Aug 2026 (romania-insider), S&P BBB-/negative affirmed 2 Oct 2026 (Agerpres 3 Oct), Fitch BBB-/negative per Agerpres 1 Aug 2026; tax 16% on PwC quick chart. | 2026-12-19: Eurobond refreshed from finanzen.at (same ISIN, Stuttgart): yield 7.21% at 101.80 (page text computes from 102.113), quote 2026-12-18 21:02; source switched from Borsa Italiana MOT (7.24% gross at reference price 102.68 of 2026-12-10, page still that copy; Borsa Italiana and finanzen may use different yield conventions, so the 0.03 pt move is not meaningful). No rating action found for 9-19 Dec (search-result titles only)."
+  },
+  "RWA": {
+   "ratings": {
+    "moodys": {
+     "rating": "B2",
+     "outlook": "stable",
+     "as_of": "2025-09-19",
+     "source_url": "https://www.minecofin.gov.rw/1/investor-relations/credit-ratings-1"
+    },
+    "sp": {
+     "rating": "B+",
+     "outlook": "stable",
+     "as_of": "2026-11-16",
+     "source_url": "https://allafrica.com/stories/202611170682.html"
+    },
+    "fitch": {
+     "rating": "B+",
+     "outlook": "stable",
+     "as_of": "2026-09-15",
+     "source_url": "https://minecofin.gov.rw/news-detail/fitch-ratings-affirms-rwandas-b-credit-rating-upgrades-outlook-to-stable"
+    }
+   },
+   "corporate_tax_pct": 28,
+   "tax_source_url": "https://taxsummaries.pwc.com/rwanda/corporate/taxes-on-corporate-income",
+   "eurobond": {
+    "yield_pct": 7.11,
+    "instrument": "Rwanda 5.5% 2031 USD",
+    "as_of": "2026-12-11",
+    "source_url": "https://www.finanzen.net/anleihen/a3kuwe-ruanda-anleihe"
+   },
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-05",
+   "note": "Re-verified 2026-12-05. Ministry of Finance credit-ratings page (re-opened 2026-12-12, unchanged): Moody's B2 stable (19 Sep 2025), S&P B+ stable, Fitch B+ stable (outlook to stable 13 Mar 2026); fxempire still shows Moody's outlook negative (stale, Mar 2025). S&P as_of is the 16 Nov 2026 affirmation (New Times via allAfrica). Fitch as_of 2026-09-15 is the ministry news date of the Sep 2026 reaffirmation; New Times dates the ministry announcement 14 Sep 2026 - one-day doubt, left unchanged. CIT 28% per PwC (reviewed 23 Sep 2026). 2026-12-12: no new rating action found. Only USD bond is the 2031 (about 4.7y left); yield refreshed: 7.111% to maturity from finanzen.net, computed on the clean price of 11 Dec 2026 (93.79; last quote 93.64); divvydiary shows 7.34% at 93.31, undated. | no documented project-loan margin found"
+  },
+  "SAU": {
+   "ratings": {
+    "moodys": {
+     "rating": "Aa3",
+     "outlook": "stable",
+     "as_of": "2026-05-22",
+     "source_url": "https://www.mof.gov.sa/en/w/moody-s-affirms-its-credit-rating-of-saudi-arabia-at-aa3-with-stable-outlook-3"
+    },
+    "sp": {
+     "rating": "A+",
+     "outlook": "stable",
+     "as_of": "2026-09-11",
+     "source_url": "https://enterpriseam.com/ksa/2026/09/13/saudi-keeps-its-a-rating-from-sp-but-the-export-route-it-rests-on-has-just-been-stalled/"
+    },
+    "fitch": {
+     "rating": "A+",
+     "outlook": "stable",
+     "as_of": "2026-07-10",
+     "source_url": "https://enterpriseam.com/ksa/2026/07/12/fitch-affirms-saudi-a-rating-but-with-a-slowdown-in-the-cards/"
+    }
+   },
+   "corporate_tax_pct": 20,
+   "tax_source_url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+   "eurobond": {
+    "yield_pct": 5.18,
+    "instrument": "Saudi Arabia generic 10Y sovereign yield (ADCB Asset Management GCC Weekly, Bloomberg data; specific bond not named)",
+    "as_of": "2026-08-26",
+    "source_url": "https://www.adcb.com/en/multimedia/pdfs/2026/september/the-gcc-weekly-market-view-asset-august-27.pdf"
+   },
+   "project_spread_pct": 1.3,
+   "project_spread_basis": "LIBOR + 130 bps to year six, stepping up to 260 bps to maturity, on the 2019 USD 225m term loan (Natixis, Bank of China, SMBC) to Sakaka Solar Energy Co for the 300 MW Sakaka solar IPP (AidData record).",
+   "project_spread_source_url": "https://china.aiddata.org/projects/109765",
+   "checked": "2026-12-19",
+   "note": "Fully re-verified 19 Dec 2026 (eurobond not refreshed, project spread excepted). Moody's affirmed Aa3/stable: MoF release dated 23 May 2026 (re-read; action 22 May). S&P affirmed A+/stable: MoF release dated 12 Sep 2026 (re-read; as_of = preceding Fri 11 Sep). Fitch affirmed A+/stable: MoF release dated 11 Jul 2026 (mof.gov.sa/en/w/-fitch-affirms-its-credit-rating-of-saudi-arabia-at-a-with-stable-outlook, opened; as_of 10 Jul = preceding Friday). No December 2026 action found (searches; MUFG Middle East Dailies 14-16 Dec). | Tax: PwC quick chart 20% (reviewed 29 Jul 2026); 2027 budget (approved) - no CIT rate change found. | Eurobond: generic 10Y yield 5.18% from ADCB GCC Weekly 27 Aug 2026 (data 26 Aug), bond not named, >3 months old; 19 Dec: ADCB lists GCC weeklies dated 11 and 17 Dec 2026 but the PDFs could not be opened (fetch blocked), block unchanged. | Project spread: AidData page blocked again, value left as stored (not re-verified)."
+  },
+  "SDN": {
+   "ratings": {
+    "moodys": null,
+    "sp": null,
+    "fitch": null
+   },
+   "corporate_tax_pct": 35,
+   "tax_source_url": "https://tradingeconomics.com/sudan/corporate-tax-rate",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-05",
+   "note": "Fully re-verified 2026-12-05. Unrated by Moody's/S&P/Fitch (tradingeconomics rating page shows no agency rating; not independently confirmed on agency sites); no traded USD sovereign bond found; conflict/sanctions. Tax 35% per tradingeconomics (source: Sudan Chamber of Taxation, reference Dec 2026) and taxatlas (updated 28 Jan 2026); no official text opened. | no documented project-loan margin found"
+  },
+  "SEN": {
+   "ratings": {
+    "moodys": {
+     "rating": "Ca",
+     "outlook": "stable",
+     "as_of": "2026-10-29",
+     "source_url": "https://www.ecofinagency.com/news-finances/3010-60297-senegals-foreign-bondholders-face-35-to-65-losses-moodys-warns"
+    },
+    "sp": {
+     "rating": "CC",
+     "outlook": "negative",
+     "as_of": "2026-09-04",
+     "source_url": "https://www.riotimesonline.com/senegal-sp-cc-downgrade-debt-restructuring-2026/"
+    },
+    "fitch": null
+   },
+   "corporate_tax_pct": 30,
+   "tax_source_url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+   "eurobond": {
+    "yield_pct": 20.72,
+    "instrument": "Senegal 6.25% USD due 23 May 2033 (XS1619155564)",
+    "as_of": "2026-10-30",
+    "source_url": "https://www.ecofinagency.com/news/1011-60686-senegal-keeps-paying-eurobond-coupons-the-heavier-debt-burden-is-in-the-regional-market"
+   },
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-11-28",
+   "note": "re-verified 2026-11-28: debt restructuring under way (plan announced 1 Sep 2026), default expected by agencies; Moody's cut FC rating Caa2 to Ca on 2026-10-29, outlook negative to stable (also on UNDP credit-ratings platform and africaneurobonds.com, opened 2026-12-19); S&P CCC+ to CC negative on 2026-09-04 (tradingeconomics table, opened 2026-12-19); not rated by Fitch; tax 30% on PwC quick chart; no December rating action seen (search budget ran out). Eurobond NOT refreshed 2026-12-19: stored 20.72% is an indicative Stuttgart quote for 30 Oct reported by Ecofin - stale and probably too low; africaneurobonds.com shows the 2033 at 49.375/50.625 at the 17 Dec 2026 close with no yield (17 Dec ask yields: 2031 32.75%, 2048 14.38%, 2037 EUR 16.14%; average ask yield of the three USD bonds 23.25%). | no documented project-loan margin found"
+  },
+  "SLE": {
+   "ratings": {
+    "moodys": null,
+    "sp": null,
+    "fitch": null
+   },
+   "corporate_tax_pct": 30,
+   "tax_source_url": "https://orbitax.com/news/country/article/Sierra-Leone-Parliament-Enacts-60727",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-19",
+   "note": "re-verified 2026-12-19: unrated by Moody's/S&P/Fitch - UNDP Sierra Leone (25 Mar 2026): 'Sierra Leone has never been rated'; tradingeconomics rating page lists no agency rating; no USD sovereign eurobond known; Tax: Finance Act 2026 (enacted Nov 2025, effective 1 Jan 2026) raised CIT from 25% to 30% (Orbitax); tradingeconomics shows 30% for Dec 2026; a Nov 2026 commentary on the 2027 budget says revenue plans rely on already-legislated measures incl. 'the restored 30% corporate rate', not new rate increases (secondary source; Finance Act 2027 text not found - search budget ran out); not on PwC quick chart | no documented project-loan margin found (not re-searched this run)"
+  },
+  "SOM": {
+   "ratings": {
+    "moodys": null,
+    "sp": null,
+    "fitch": null
+   },
+   "corporate_tax_pct": 30,
+   "tax_source_url": "https://sominvest.gov.so/procedures/tax-regime/",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-12",
+   "note": "Fully re-verified 2026-12-12. Unrated: tradingeconomics rating page shows no Moody's/S&P/Fitch rating and no rating action found; not confirmed on agency sites. No traded USD sovereign bond found. Tax 30: government investment office (SomInvest, re-opened) shows a graduated federal CIT schedule, 0% to 30%, top rate 30% on yearly income above USD 30,000 (used as standard rate; citing Law No. 5 of 1966). Other aggregators disagree (taxatlas 10-15, mauritiustrade 35); MoF income tax manual not opened. | no documented project-loan margin found"
+  },
+  "SRB": {
+   "ratings": {
+    "moodys": {
+     "rating": "Ba2",
+     "outlook": "stable",
+     "as_of": "2026-02-27",
+     "source_url": "https://nbs.rs/en/finansijsko_trziste/informacije-za-investitore-i-analiticare/rejtng_RS/"
+    },
+    "sp": {
+     "rating": "BBB-",
+     "outlook": "stable",
+     "as_of": "2026-03-13",
+     "source_url": "https://n1info.rs/english/news/central-bank-sp-affirms-serbias-bbb-investment-grade-rating-with-stable-outlook/"
+    },
+    "fitch": {
+     "rating": "BB+",
+     "outlook": "positive",
+     "as_of": "2026-11-20",
+     "source_url": "https://nbs.rs/en/finansijsko_trziste/informacije-za-investitore-i-analiticare/rejtng_RS/"
+    }
+   },
+   "corporate_tax_pct": 15,
+   "tax_source_url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+   "eurobond": null,
+   "project_spread_pct": 2.7,
+   "project_spread_basis": "6-month EURIBOR + 2.7% on China Eximbank's 2020 EUR 164.6m 15-year buyer's credit to the Republic of Serbia for the Obrenovac-Novi Beograd heating pipeline (AidData record).",
+   "project_spread_source_url": "https://china.aiddata.org/projects/67648",
+   "checked": "2026-11-21",
+   "note": "Fitch affirmed BB+/positive on 2026-11-20 per the NBS rating page (no rating/outlook change). S&P affirmation reported 17 Mar 2026; date is the scheduled review date (13 Mar) from the debt office calendar; NBS page lists only the Oct 2024 upgrade for S&P and the 27 Feb 2026 affirmation for Moody's - outcomes of Moody's 28 Aug and S&P 11 Sep 2026 scheduled reviews not found. Tax from PwC quick chart. Eurobond: USD bonds trade (5.5% 2036 XS3363387351, 6% 2034) but no dated yield quote found. | 2026-12-19: NBS rating page re-opened - unchanged (S&P BBB-/stable, Fitch BB+/positive affirmed 20 Nov 2026, Moody's Ba2/stable affirmed 27 Feb 2026); tax 15% on PwC quick chart (page copy of 2026-10-27); AidData record not re-opened (fetch blocked), checked date kept."
+  },
+  "SSD": {
+   "ratings": {
+    "moodys": null,
+    "sp": null,
+    "fitch": null
+   },
+   "corporate_tax_pct": 30,
+   "tax_source_url": "https://mofp.gov.ss/wp-content/uploads/2025/12/Draft-Finance-Bill-2025-2026.pdf",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-05",
+   "note": "Fully re-verified 2026-12-05. Unrated by Moody's/S&P/Fitch (tradingeconomics rating page shows no agency rating; not independently confirmed on agency sites); no traded USD sovereign bond found. Tax 30% kept: Ministry of Finance draft Finance Bill 2025/2026 (s.8(2), Schedule 1(A)) sets business profit tax at a flat 30% for small, medium and large enterprises - a DRAFT, enactment not confirmed; agrees with Damodaran Jan 2026 table (30, previous source); taxatlas still shows 25. | no documented project-loan margin found"
+  },
+  "STP": {
+   "ratings": {
+    "moodys": null,
+    "sp": null,
+    "fitch": null
+   },
+   "corporate_tax_pct": 25,
+   "tax_source_url": "https://static.heritage.org/index/pdf/2026/2026_indexofeconomicfreedom_sao-tome-principe.pdf",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-05",
+   "note": "unrated by the three agencies (Wikipedia list: among UN members not rated by any agency, re-checked 2026-12-05); no traded USD sovereign eurobond found (search 2026-12-05, not confirmed by a primary source); Tax: Heritage 2026 Index 'top corporate tax rate is 25 percent' (PDF re-opened 2026-12-05) | no documented project-loan margin found"
+  },
+  "SWZ": {
+   "ratings": {
+    "moodys": {
+     "rating": "B2",
+     "outlook": "stable",
+     "as_of": "2026-11-27",
+     "source_url": "https://www.riotimesonline.com/moodys-affirms-eswatini-b2-rating-debt-2026/"
+    },
+    "sp": null,
+    "fitch": null
+   },
+   "corporate_tax_pct": 25,
+   "tax_source_url": "https://taxsummaries.pwc.com/eswatini/corporate/taxes-on-corporate-income",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-05",
+   "note": "Moody's only (S&P, Fitch not rated; absent from both tables of the Wikipedia list); Moody's affirmed B2/stable, as_of is press-report date 2026-11-27 (Rio Times; action date not stated; not seen on a primary page); upgrade B3->B2 was November 2024; tradingeconomics shows B2/stable; tax 25% for year-ends after 31 Dec 2024, previously 27.5% (PwC, reviewed 2026-03-30); no USD sovereign eurobond found (search 2026-12-05: only ZAR JSE programme and domestic paper); | no documented project-loan margin found"
+  },
+  "SYC": {
+   "ratings": {
+    "moodys": null,
+    "sp": null,
+    "fitch": {
+     "rating": "BB",
+     "outlook": "stable",
+     "as_of": "2026-09-03",
+     "source_url": "https://nation.sc/articles/32187/fitch-affirms-seychelles-at-bb"
+    }
+   },
+   "corporate_tax_pct": 25,
+   "tax_source_url": "https://src.gov.sc/seychelles-tax-system/",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-12",
+   "note": "Fully re-verified 2026-12-12. Fitch BB stable affirmed 3 Sep 2026 (nation.sc, re-opened); no later action found; no Moody's/S&P rating (fxempire NR). Business tax 15% on first SCR 1m, 25% above (Seychelles Revenue Commission page, re-opened) - 25 used as standard rate; aggregators disagree (tradingeconomics 33, taxatlas 25/30) and were disregarded in favour of the SRC page. No traded USD sovereign bond: Q2 2026 Debt Bulletin (https://www.finance.gov.sc/wp-content/uploads/2026/08/260818-Q2-Debt-Bulletin-2026-Final.pdf, not re-opened) mentions no Eurobond; no Q3 bulletin or Eurobond issuance found. | no documented project-loan margin found"
+  },
+  "SYR": {
+   "ratings": {
+    "moodys": null,
+    "sp": null,
+    "fitch": null
+   },
+   "corporate_tax_pct": 28,
+   "tax_source_url": "https://tradingeconomics.com/syria/corporate-tax-rate",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-05",
+   "note": "19 Dec 2026: search found no enactment of the new income tax law and no rating; values and checked date kept. | Earlier note: Unrated by Moody's/S&P/Fitch (not in the countryeconomy.com sovereign ratings table, opened 5 Dec 2026; SANA 19 Dec 2025: central bank governor only proposed starting with an unpublished 'shadow' rating; no assigned rating found). | Eurobond: no traded USD sovereign bond found; Finance Ministry was preparing a first sovereign sukuk (SP Today 25 May 2026), no issuance found. | Tax re-verified 5 Dec 2026: tradingeconomics (Ministry of Finance) still 28%; draft income tax law would set 10% (priority sectors) / 15% (others) (Karam Shaar, Sep 2025) and a ministerial decision to cut CIT from 28% to under 15% was reported 25 May 2026 (SP Today), but enactment/entry into force could not be confirmed (globaltaxguide, verified 8 Aug 2026: reform not yet in force) - rate left at 28, DOUBTFUL, re-check. | no documented project-loan margin found"
+  },
+  "TCD": {
+   "ratings": {
+    "moodys": null,
+    "sp": {
+     "rating": "B-",
+     "outlook": "stable",
+     "as_of": "2026-09-11",
+     "source_url": "https://www.financialafrik.com/2026/09/14/tchad-sp-confirme-la-note-b-b-avec-lor-en-appui-du-petrole/"
+    },
+    "fitch": {
+     "rating": "B-",
+     "outlook": "stable",
+     "as_of": "2026-10-08",
+     "source_url": "https://ecomatin.net/tchad-fitch-et-sp-confirment-la-note-b-avec-une-perspective-stable"
+    }
+   },
+   "corporate_tax_pct": 35,
+   "tax_source_url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-12",
+   "note": "re-verified 2026-12-12: S&P affirmed B-/B stable on 2026-09-11 (Financial Afrik, opened); Fitch B- stable - EcoMatin gives 8 Oct 2026 as the confirmation date for both agencies, Tchadinfos (12 Oct 2026) confirms both at B- stable without dates; not rated by Moody's (aggregators; not confirmed on agency site this run); tax 35% (tradingeconomics Dec 2026, Damodaran Jan 2026 table; KPMG note on Finance Law 2026 and EcoMatin 23 Nov 2026 on the 2027 bill show no change to the standard rate); no USD sovereign eurobond known; no rating action or tax change found 2-12 Dec (limited search) | no documented project-loan margin found (not re-searched this run: search budget exhausted)"
+  },
+  "TGO": {
+   "ratings": {
+    "moodys": {
+     "rating": "B3",
+     "outlook": "positive",
+     "as_of": "2026-09-25",
+     "source_url": "https://www.linfodrome.com/economie/127665-notation-moody-s-et-s-and-p-stable-a-positive-lome-respire-mieux-sur-les-marches-financiers"
+    },
+    "sp": {
+     "rating": "B+",
+     "outlook": "positive",
+     "as_of": "2026-10-16",
+     "source_url": "https://www.linfodrome.com/economie/127665-notation-moody-s-et-s-and-p-stable-a-positive-lome-respire-mieux-sur-les-marches-financiers"
+    },
+    "fitch": null
+   },
+   "corporate_tax_pct": 27,
+   "tax_source_url": "https://www.pwc.com/gh/en/assets/pdf/2026-togo-tax-facts-and-figures.pdf",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-19",
+   "note": "re-verified 2026-12-19: Moody's B3, outlook stable to positive on 2026-09-25, and S&P B+, outlook stable to positive on 2026-10-16 (fxempire and tradingeconomics rating tables, both opened; press: linfodrome 16 Nov 2026); not rated by Fitch (no Fitch row on either aggregator); tax 27% per PwC '2026 Togo tax facts and figures' (opened); 2027 finance bill passed first reading 26 Nov 2026 - press (beninwebtv 28 Nov) reports extended incentives and base-broadening, no mention of a change to the 27% rate (inferred unchanged); no USD sovereign eurobond identified; no December rating action seen (search budget ran out) | no documented project-loan margin found (not re-searched this run: search budget exhausted)"
+  },
+  "TJK": {
+   "ratings": {
+    "moodys": {
+     "rating": "B2",
+     "outlook": "stable",
+     "as_of": "2026-03-05",
+     "source_url": "https://www.fxempire.com/credit-ratings/tajikistan"
+    },
+    "sp": {
+     "rating": "B+",
+     "outlook": "stable",
+     "as_of": "2026-08-14",
+     "source_url": "https://www.fxempire.com/credit-ratings/tajikistan"
+    },
+    "fitch": null
+   },
+   "corporate_tax_pct": 18,
+   "tax_source_url": "https://taxsummaries.pwc.com/tajikistan/corporate/taxes-on-corporate-income",
+   "eurobond": {
+    "yield_pct": 6.5967,
+    "instrument": "Republic of Tajikistan 7.125% USD amortising notes due 14 Sep 2027 (XS1676401414)",
+    "as_of": "2026-12-11",
+    "source_url": "https://www.finanzen.net/anleihen/a19n5u-tadschikistan-anleihe"
+   },
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-05",
+   "note": "not rated by Fitch; S&P upgraded B to B+ on 2026-08-14; CIT 18% general (13% goods producers, 20% financial/mobile), PwC last reviewed 2024-06-12; Eurobond: only USD sovereign bond; amortising, under 1 year to final maturity, so not a 10y benchmark; no documented project-loan margin found | Re-verified 2026-12-05: aggregator (S&P B+/stable 2026-08-14, Moody's B2/stable 2026-03-05, Fitch not rated) and PwC page re-read, nothing changed; Eurobond: no dated quote found, yield kept from 2026-10-28 - divvydiary shows an undated price 98.61 / yield 9.20%, well above the stored 6.6671%, so the stored yield is doubtful; project-loan margin not re-searched | 2026-12-12: Eurobond refreshed - finanzen.net shows 6.5967% to maturity on 2026-12-11 (clean price about 100); divvydiary still shows an undated 9.26% at price 98.60, so sources disagree on this short amortising bond and the yield stays doubtful; no rating action found for 2-12 Dec 2026; country not fully re-verified this week"
+  },
+  "TKM": {
+   "ratings": {
+    "moodys": null,
+    "sp": null,
+    "fitch": {
+     "rating": "BB-",
+     "outlook": "stable",
+     "as_of": "2026-07-22",
+     "source_url": "https://www.finmarket.ru/database/news/6670804"
+    }
+   },
+   "corporate_tax_pct": 20,
+   "tax_source_url": "https://taxsummaries.pwc.com/Turkmenistan/Corporate/Taxes-on-corporate-income",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-19",
+   "note": "Re-verified 2026-12-19: Fitch only - Fitch affirmed BB-/stable on 2026-07-22 (Finmarket report re-opened); tradingeconomics reports only a Fitch rating (BB-/stable); Moody's and S&P not rated per aggregator reading of 2026-11-21 (fxempire, not re-opened); no rating action found for 9-19 Dec 2026; CIT: stored 20% is the rate for branches of foreign entities, oil and gas operations and entities more than 50% state-owned; PwC gives 8% for Turkmen legal entities (2% for SMEs) - PwC page re-read, last reviewed 2024-07-02; no USD sovereign bond found; project-loan margin searched: CDB Galkynysh gas-field loans to Turkmengaz are fixed-rate (4.8426% 2009, 4.8855% 2011 per AidData), no floating margin documented"
+  },
+  "TUN": {
+   "ratings": {
+    "moodys": {
+     "rating": "Caa1",
+     "outlook": "stable",
+     "as_of": "2026-07-28",
+     "source_url": "https://managers.tn/2026/07/29/moodys-maintient-la-note-souveraine-de-la-tunisie-a-caa1-stable-mais-vulnerable/"
+    },
+    "sp": null,
+    "fitch": {
+     "rating": "B-",
+     "outlook": "stable",
+     "as_of": "2026-09-08",
+     "source_url": "https://www.lapresse.tn/2026/09/08/fitch-maintient-la-note-de-la-tunisie-a-b-avec-une-perspective-stable/"
+    }
+   },
+   "corporate_tax_pct": 20,
+   "tax_source_url": "https://taxsummaries.pwc.com/tunisia/corporate/taxes-on-corporate-income",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-05",
+   "note": "not rated by S&P; Fitch affirmed B- stable 2026-09-08 (La Presse; allafrica 2026-09-09 agrees); Moody's Caa1 stable is a periodic review, not a rating action: press date 2026-07-28, report dated 2026-07-24 per businessnews.com.tn; tax 20% general rate (PwC, reviewed 2026-06-29; +4% contribution for banks/insurers/telecoms); Eurobond null: only USD bond found is BCT 8.25% 2027 (under 1 year), not a 10-year proxy | no documented project-loan margin found | Re-verified 2026-12-05. | 2026-12-19: no rating action found for 9-19 Dec in search results; 2027 finance-law tax measures still not checked (search returned only rating news; search budget exhausted)."
+  },
+  "TUR": {
+   "ratings": {
+    "moodys": {
+     "rating": "Ba3",
+     "outlook": "stable",
+     "as_of": "2026-07-24",
+     "source_url": "https://www.hurriyetdailynews.com/amp/moodys-completes-periodic-review-of-turkiye-takes-no-rating-action-224798"
+    },
+    "sp": {
+     "rating": "BB-",
+     "outlook": "stable",
+     "as_of": "2026-04-17",
+     "source_url": "https://hurriyetdailynews.com/s-p-affirms-turkiyes-ratings-outlook-stable-221211"
+    },
+    "fitch": {
+     "rating": "BB-",
+     "outlook": "stable",
+     "as_of": "2026-07-17",
+     "source_url": "https://www.hurriyetdailynews.com/fitch-affirms-turkiyes-bb-rating-with-stable-outlook-224514"
+    }
+   },
+   "corporate_tax_pct": 25,
+   "tax_source_url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+   "eurobond": {
+    "yield_pct": 7.99,
+    "instrument": "Republic of Turkey 6.800% 04-Nov-2036 USD",
+    "as_of": "2026-12-11",
+    "source_url": "https://www.iktisatbank.com/eurobonds-mtn-prices"
+   },
+   "project_spread_pct": 5.5,
+   "project_spread_basis": "LIBOR + 5.5% on the November 2021 USD 523m 12-year syndicated loan (Turkish banks, ICBC, CCB) to Kalyon Gunes Enerjisi for the 1.35 GW Karapinar solar plant (AidData record).",
+   "project_spread_source_url": "https://china.aiddata.org/projects/100675",
+   "checked": "2026-12-12",
+   "note": "19 Dec 2026: no new action found; Fitch path confirmed on fxempire (BB-/positive 23 Jan 2026, back to stable 10 Apr 2026, affirmed Jul). Eurobond not refreshed - Iktisatbank page blocked this run, 11 Dec quote kept; checked date kept. | Fully re-verified 12 Dec 2026 (project spread excepted). Eurobond refreshed from Iktisatbank (table updated 11.12.2026 22:07; US900123DS65 annual yield 7.990%, dirty bid/ask 91.77/92.64; bank indicative quote, not an exchange close; same page: 3.01.2035 7.53%, 16.09.2035 7.93%, 17.03.2036 7.81%, 30.01.2037 7.88%). Ratings re-read on Hurriyet Daily News: Moody's Ba3/stable (periodic review 24 Jul 2026, no action), Fitch BB-/stable (affirmed, article 18 Jul 2026, action Fri 17 Jul), S&P BB-/B stable (affirmed, article 19 Apr 2026, action Fri 17 Apr). No 2026 review slots remain after S&P 16 Oct. Search budget ran out before a dedicated 2-12 Dec 2026 news search; no action found. countryeconomy's Fitch 'B' for Turkey is stale. | Tax: PwC quick chart (reviewed 9 Sep 2026; cached copy) 25%, 30% financial sector; Law 7582 (2026) adds a 12.5% rate for companies engaged exclusively in manufacturing/agricultural production from the 2027 tax period, standard rate stays 25%. | Project spread: AidData page not re-fetched, value left as stored."
+  },
+  "TZA": {
+   "ratings": {
+    "moodys": {
+     "rating": "B1",
+     "outlook": "stable",
+     "as_of": "2026-02-20",
+     "source_url": "https://thecitizen.co.tz/tanzania/news/national/moody-s-affirms-tanzania-at-b1-flags-political-risks-despite-6pc-growth-outlook-5367180"
+    },
+    "sp": null,
+    "fitch": {
+     "rating": "B+",
+     "outlook": "positive",
+     "as_of": "2026-08-21",
+     "source_url": "https://tanzaniainvest.com/economy/fitch-positive-outlook-b-plus-rating-august-2026"
+    }
+   },
+   "corporate_tax_pct": 30,
+   "tax_source_url": "https://taxsummaries.pwc.com/tanzania/corporate/taxes-on-corporate-income",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-19",
+   "note": "Fully re-verified 2026-12-19. Moody's B1 stable affirmed Feb 2026 (The Citizen, 21 Feb 2026; exact action date not stated, as_of 2026-02-20 kept as approximate; fxempire shows B1 stable unchanged since 22 Mar 2024). Fitch B+ with outlook revised to positive on 21 Aug 2026 (tanzaniainvest, fxempire, The Citizen). Not rated by S&P (fxempire NR). Daily News via allAfrica 15 Dec 2026 (https://allafrica.com/stories/202612160115.html) cites the same two ratings as current; no Dec 2026 action found. CIT 30% per PwC (reviewed 9 Sep 2026). No USD sovereign eurobond: debut public Eurobond still only planned (9fin 7 Aug 2026 https://9fin.com/insights/tanzania-public-eurobond-sukuk); no evidence of issuance as of 19 Dec 2026. | no documented project-loan margin found"
+  },
+  "UGA": {
+   "ratings": {
+    "moodys": {
+     "rating": "B3",
+     "outlook": "stable",
+     "as_of": "2024-05-17",
+     "source_url": "https://fxempire.com/credit-ratings/uganda"
+    },
+    "sp": {
+     "rating": "B-",
+     "outlook": "stable",
+     "as_of": "2026-11-06",
+     "source_url": "https://www.ceo.co.ug/sp-withdraws-positive-outlook-on-ugandas-credit-rating/"
+    },
+    "fitch": {
+     "rating": "B",
+     "outlook": "stable",
+     "as_of": "2026-08-09",
+     "source_url": "https://dmarketforces.com/fitch-affirms-uganda-at-b-ratings-constrain-by-weak-gdp-rising-debt/"
+    }
+   },
+   "corporate_tax_pct": 30,
+   "tax_source_url": "https://taxsummaries.pwc.com/uganda/corporate/taxes-on-corporate-income",
+   "eurobond": null,
+   "project_spread_pct": 3.5,
+   "project_spread_basis": "LIBOR + 3.5% on China Eximbank's commercial buyer's credit tranche (signed February 2015, 15 years) to the Government of Uganda for the 600 MW Karuma hydropower project (AidData record).",
+   "project_spread_source_url": "https://china.aiddata.org/projects/30919/",
+   "checked": "2026-12-12",
+   "note": "Fully re-verified 2026-12-12: S&P B-/stable, outlook revised positive -> stable on 2026-11-06 (tradingeconomics table Nov 06 2026; CEO East Africa); Fitch B/stable, as_of is press-report date 2026-08-09 of the 2026 affirmation (MarketForces Africa; action date not stated); Moody's B3/stable, date is last rating change 2024-05-17 (fxempire; tradingeconomics agrees), later affirmations not confirmed; no newer action found; tax 30% (PwC, reviewed 2026-10-22); project spread confirmed on AidData record 30919 (LIBOR + 3.5% buyer's credit, signed 2015-02-20, 15 years); no traded USD sovereign eurobond known (absence not re-searched 2026-12-12, search budget exhausted; not confirmed by a primary source)."
+  },
+  "UZB": {
+   "ratings": {
+    "moodys": {
+     "rating": "Ba2",
+     "outlook": "stable",
+     "as_of": "2026-06-25",
+     "source_url": "https://www.fxempire.com/credit-ratings/uzbekistan"
+    },
+    "sp": {
+     "rating": "BB+",
+     "outlook": "stable",
+     "as_of": "2026-11-20",
+     "source_url": "https://www.spot.uz/en/2026/11/21/sp-rating/"
+    },
+    "fitch": {
+     "rating": "BB",
+     "outlook": "positive",
+     "as_of": "2026-06-03",
+     "source_url": "https://kun.uz/en/news/2026/06/03/fitch-affirms-uzbekistan-at-bb-while-shifting-rating-outlook-to-positive-3172b3"
+    }
+   },
+   "corporate_tax_pct": 15,
+   "tax_source_url": "https://taxsummaries.pwc.com/republic-of-uzbekistan/corporate/taxes-on-corporate-income",
+   "eurobond": {
+    "yield_pct": 6.4803,
+    "instrument": "Republic of Uzbekistan 3.9% USD notes due 19 Oct 2031 (XS2365195978)",
+    "as_of": "2026-12-11",
+    "source_url": "https://www.finanzen.net/anleihen/a3kt9a-usbekistan-anleihe"
+   },
+   "project_spread_pct": 3.6,
+   "project_spread_basis": "6-month LIBOR + 3.6% on China Development Bank's August 2012 USD 220m 15-year loan to Uzbekenergo for the 370 MW Tashkent combined-cycle power plant modernisation (AidData record).",
+   "project_spread_source_url": "https://china.aiddata.org/projects/40148/",
+   "checked": "2026-12-05",
+   "note": "S&P upgraded BB to BB+ (stable) on 2026-11-20 (spot.uz and Trend 2026-11-21, Times of Central Asia 2026-11-23, all opened) - resolves last week's unverified flag; Moody's upgraded Ba3 to Ba2 on 2026-06-25; Fitch outlook positive since 2026-06-03; CIT 15% (20% banks, cement, mobile, malls), PwC last reviewed 2026-08-27; Eurobond: quote is the 2031 bond (~5y), kept from 2026-11-11 - no fresher dated yield found on 2026-12-05 (Deutsche Boerse page empty, finanzen.net shows undated price 83.49, cbonds shows no yield); no ~10y USD bond found | 2026-12-12: Eurobond refreshed from finanzen.net - 6.4803% to maturity on 2026-12-11 (clean price 89.53); finanzen.ch page last showed 6.27% on 2026-11-16; S&P upgrade of 2026-11-20 re-confirmed on the Ministry of Economy and Finance release (https://gov.uz/en/imv/news/view/250600); no rating action found for 2-12 Dec 2026; country not fully re-verified this week | 2026-12-19: Eurobond - finanzen.net could not be opened; divvydiary shows an undated 6.60% to maturity (price 89.38), so the dated 2026-12-11 quote is kept; kun.uz 2026-12-09 reports main tax rates stay unchanged in 2027 (https://kun.uz/en/news/2026/12/09/uzbekistan-keeps-main-tax-rates-unchanged-considers-5-excise-and-6-rental-rate-increases-for-2027-64095); no sovereign rating action found for 9-19 Dec 2026; not fully re-verified"
+  },
+  "VNM": {
+   "ratings": {
+    "moodys": {
+     "rating": "Ba1",
+     "outlook": "stable",
+     "as_of": "2026-11-27",
+     "source_url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/27/moody039s-upgrades-vietnam-sovereign-rating-on-governance-reforms-economic-shift"
+    },
+    "sp": {
+     "rating": "BB+",
+     "outlook": "stable",
+     "as_of": "2022-05-26",
+     "source_url": "https://www.fxempire.com/credit-ratings/vietnam"
+    },
+    "fitch": {
+     "rating": "BB+",
+     "outlook": "stable",
+     "as_of": "2023-12-08",
+     "source_url": "https://www.fxempire.com/credit-ratings/vietnam"
+    }
+   },
+   "corporate_tax_pct": 20,
+   "tax_source_url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-11-28",
+   "note": "Moody's upgraded Ba2/positive to Ba1/stable on 2026-11-27 (The Star/Reuters; also thoibaotaichinhvietnam.vn and fxempire). S&P/Fitch dates are last rating changes (fxempire re-opened 2026-11-28); later affirmations not verified. Fitch rates VNM senior secured debt BBB- (Jan 2026) but issuer rating stays BB+. Tax 20% re-confirmed on PwC quick chart 2026-11-28. Eurobond: No traded USD sovereign bond found: finanzen.net list shows only the matured 4.8% 2024 and unquoted 2028 restructuring notes (https://www.finanzen.net/anleihen/vietnam-anleihen). | no documented project-loan margin found | 2026-12-19: no S&P/Fitch action found in search results for 9-19 Dec (countryeconomy lists Fitch 'BB' for Viet Nam - stale pre-2023 value, ignored)."
+  },
+  "YEM": {
+   "ratings": {
+    "moodys": null,
+    "sp": null,
+    "fitch": null
+   },
+   "corporate_tax_pct": 20,
+   "tax_source_url": "https://tradingeconomics.com/yemen/corporate-tax-rate",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-05",
+   "note": "19 Dec 2026: not re-searched; values and checked date kept. | Earlier note: Unrated by Moody's/S&P/Fitch (not in the countryeconomy.com sovereign ratings table, opened 5 Dec 2026; no primary confirmation); conflict. | Eurobond: no traded USD sovereign bond found (not confirmed by a primary source, not re-searched). | Tax re-read 5 Dec 2026: tradingeconomics (Yemen Tax Authority) 20%, series last dated 2020-21 - old data, no fresher source found. | no documented project-loan margin found"
+  },
+  "ZAF": {
+   "ratings": {
+    "moodys": {
+     "rating": "Ba2",
+     "outlook": "positive",
+     "as_of": "2026-05-22",
+     "source_url": "https://www.gov.za/news/media-statements/government%E2%80%99s-response-rating-action-moody%E2%80%99s-investors-service-22-may-2026"
+    },
+    "sp": {
+     "rating": "BB+",
+     "outlook": "stable",
+     "as_of": "2026-11-27",
+     "source_url": "https://www.gov.za/news/media-statements/government%E2%80%99s-response-rating-action-sp-global-ratings-28-nov-2026"
+    },
+    "fitch": {
+     "rating": "BB",
+     "outlook": "stable",
+     "as_of": "2026-06-05",
+     "source_url": "https://www.gov.za/news/media-statements/government-welcomes-fitch-ratings-upgrade-south-africa-08-jun-2026"
+    }
+   },
+   "corporate_tax_pct": 27,
+   "tax_source_url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+   "eurobond": {
+    "yield_pct": 6.995,
+    "instrument": "South Africa 7.1% USD due 19 Nov 2036 (XS2908172260)",
+    "as_of": "2026-12-04",
+    "source_url": "https://www.africaneurobonds.com/learn/southafrica/7-1-percent-2036/"
+   },
+   "project_spread_pct": 2.57,
+   "project_spread_basis": "3-month LIBOR + 257 bps on China Development Bank's 2015 USD 1.5bn 15-year buyer's credit to Transnet for locomotive acquisition, margin as reported in 2014 before final contract (AidData record).",
+   "project_spread_source_url": "https://china.aiddata.org/projects/58599/",
+   "checked": "2026-12-05",
+   "note": "S&P upgraded foreign-currency rating BB -> BB+, outlook positive -> stable, on 2026-11-27 (National Treasury statement of 2026-11-28 on gov.za; action date from Financial Afrik 2026-11-28; local-currency rating raised to BBB-); Moody's only published a periodic review on 2026-11-27, no action: Ba2/positive unchanged (outlook raised 2026-05-22, gov.za); Fitch BB/stable (upgrade from BB- 2026-06-05), Fitch review due 2026-12-11; tax 27% (PwC quick chart); project spread on AidData record 58599; Eurobond yield = mid of indicative bid/ask yields 7.03/6.96 at 4 Dec 2026 close (africaneurobonds.com, aggregator). 2026-12-19: still no report of a Fitch action from the scheduled 2026-12-11 review found (gov.za Fitch statement page still shows the June upgrade; search budget ran out), Fitch kept at BB/stable, to re-check; fresher eurobond yield not obtained (price page shows 17 Dec 2026 close 101.132/101.632 without a yield), value and as_of kept."
+  },
+  "ZMB": {
+   "ratings": {
+    "moodys": {
+     "rating": "Caa1",
+     "outlook": "positive",
+     "as_of": "2026-10-30",
+     "source_url": "https://zambianobserver.com/?p=747987"
+    },
+    "sp": {
+     "rating": "B-",
+     "outlook": "stable",
+     "as_of": "2026-11-20",
+     "source_url": "https://cbonds.com/news/4183843/"
+    },
+    "fitch": {
+     "rating": "B-",
+     "outlook": "stable",
+     "as_of": "2026-11-26",
+     "source_url": "https://bytewire.news/fitch-affirms-zambia-at-b-stable-outlook/"
+    }
+   },
+   "corporate_tax_pct": 30,
+   "tax_source_url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates",
+   "eurobond": {
+    "yield_pct": 7.555,
+    "instrument": "Zambia 5.75% step-up USD due 30 Jun 2033 (restructured Bond A, XS2837240261)",
+    "as_of": "2026-12-10",
+    "source_url": "https://www.africaneurobonds.com/learn/zambia/5-75-percent-2033/"
+   },
+   "project_spread_pct": 5.0,
+   "project_spread_basis": "LIBOR + 500 bps on the July 2015 USD 365m 10-year syndicated tranche (Bank of China, ICBC, Standard Chartered) to Maamba Collieries for the 300 MW Maamba power plant phase I (AidData record).",
+   "project_spread_source_url": "https://china.aiddata.org/projects/56854",
+   "checked": "2026-12-12",
+   "note": "Fully re-verified 2026-12-12. S&P upgraded foreign-currency rating CCC+ -> B- (B-/B), outlook stable, on 2026-11-20 (cbonds news item; Lusaka Times 2026-11-22 https://www.lusakatimes.com/2026/11/22/sp-lifts-zambia-to-b-as-debt-restructuring-nears-completion/; tradingeconomics table shows S&P B-/stable Nov 20 2026) - action missed in the two previous files; not seen on an S&P page. Moody's Caa1/positive (upgrade from Caa2 on 2026-10-30, Zambian press; tradingeconomics summary agrees 2026-12-11; press page not re-opened this week). Fitch B-/stable, affirmation of 2026-11-26 per ByteWire (page not re-opened this week, not seen on a primary page; fxempire shows B-/stable). Tax: standard 30% (PwC tax summary, reviewed 2026-07-24); 2027 budget (2026-11-06) proposes +5pp only on preferentially taxed income (e.g. farming 10->15, non-traditional exports 20->25) from 2027-01-01, standard 30% unchanged, implementing legislation not yet enacted (PwC Zambia 2027 budget bulletin, regfollower 2026-11-10). Project spread confirmed on AidData record 56854 (LIBOR + 500 bps). Eurobond yield = mid of indicative bid/ask yields 7.69/7.42 at 10 Dec 2026 close (africaneurobonds.com, aggregator). Restructured amortising bond; only priced Zambia line."
+  },
+  "ZWE": {
+   "ratings": {
+    "moodys": null,
+    "sp": null,
+    "fitch": null
+   },
+   "corporate_tax_pct": 25,
+   "tax_source_url": "https://taxsummaries.pwc.com/zimbabwe/corporate/taxes-on-corporate-income",
+   "eurobond": null,
+   "project_spread_pct": null,
+   "project_spread_basis": null,
+   "project_spread_source_url": null,
+   "checked": "2026-12-19",
+   "note": "unrated by the three agencies (absent from Wikipedia list 2026-11-28 and from an Africa sovereign ratings table opened 2026-12-19); large external arrears (Coface); no traded USD sovereign eurobond known; Tax: base rate 25%, 25.75% with 3% AIDS levy (PwC reviewed 20 Nov 2024; page not re-opened 2026-12-19; '25% plus AIDS levy' also in a Zimbabwean tax commentary of 2026-11-16). PENDING/UNCONFIRMED: NewZimbabwe (2026-12-11 and 2026-12-14, https://www.newzimbabwe.com/mnangagwa-to-sign-zig358bn-budget-as-ncube-secures-parliamentary-approval/) reports the 2027 Finance Bill, passed by both houses and awaiting presidential assent, cuts the corporate rate 25% -> 24.5% from 2027-01-01; not corroborated by a second independent source (budget summaries of 2026-11-20 and 2026-12-03 report existing rates maintained), so 25% kept - re-check once the Finance Act is gazetted. | no documented project-loan margin found"
+  }
+ },
+ "changes": [
+  {
+   "iso3": "BEN",
+   "what": "Fitch upgraded Benin from B+ (positive outlook) to BB- with stable outlook",
+   "date": "2026-12-11",
+   "source_url": "https://www.financialafrik.com/2026/12/12/benin-fitch-releve-la-note-souveraine-a-bb-avec-perspective-stable/"
+  },
+  {
+   "iso3": "ETH",
+   "what": "Moody's upgraded LT foreign-currency issuer rating to Caa1 from Caa3 (was on review for upgrade); outlook positive",
+   "date": "2026-12-16",
+   "source_url": "https://allafrica.com/stories/202612180031.html"
+  },
+  {
+   "iso3": "ETH",
+   "what": "S&P raised LT foreign-currency rating to CCC+ from SD (selective default); outlook stable",
+   "date": "2026-12-17",
+   "source_url": "https://allafrica.com/stories/202612180305.html"
+  },
+  {
+   "iso3": "NAM",
+   "what": "Moody's revised outlook to stable from positive, affirmed B1",
+   "date": "2026-12-17",
+   "source_url": "https://www.intellinews.com/moodys-ends-namibias-positive-credit-outlook-affirms-b1-sovereign-rating/"
+  },
+  {
+   "iso3": "AZE",
+   "what": "Moody's upgraded Azerbaijan from Baa3 (positive outlook) to Baa2, outlook stable",
+   "date": "2026-12-10",
+   "source_url": "https://www.trend.az/azerbaijan/4256055.html"
+  }
+ ]
+}
